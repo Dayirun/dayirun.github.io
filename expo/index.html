@@ -108,39 +108,10 @@ figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
   .hero-lead{font-size:16.5px;line-height:1.72}
 }
 
-/* ---------- compare ---------- */
-.h2-strike{color:#9B9B9B;font-weight:500;text-decoration:line-through;text-decoration-thickness:.06em;text-decoration-color:#BDBDBD}
-.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);margin-top:clamp(22px,2.2vw,32px);border:1px solid var(--ink);border-radius:var(--r);overflow:hidden}
-.vs-old{padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;background:var(--bg)}
-.vs-new{padding:clamp(20px,2vw,28px);display:flex;flex-direction:column;background:var(--ink);color:#fff}
-.vs-k{font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--muted)}
-.vs-new .vs-k{color:#A6A6A6}
-.vs-num{margin-top:12px;font-size:clamp(36px,3.8vw,52px);font-weight:800;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
-.vs-num small{font-size:.34em;font-weight:700;letter-spacing:-.02em;margin-left:6px}
-.vs-old .vs-num{color:#A3A3A3;text-decoration:line-through;text-decoration-thickness:.055em;text-decoration-color:#BDBDBD}
-.vs-new .vs-num{color:#FFFFFF}
-.vs-meta{margin-top:12px;font-size:15px;line-height:1.65;color:var(--body)}
-.vs-new .vs-meta{color:rgba(255,255,255,.82)}
-.vs-new .vs-meta b{color:#fff;font-weight:700}
-.vs-rows{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:5px;font-size:14.5px;line-height:1.6;color:var(--muted)}
-.vs-new .vs-rows{border-top-color:rgba(255,255,255,.2);color:rgba(255,255,255,.78)}
-.vs-rows span b{font-weight:700;color:var(--ink);margin-right:8px}
-.vs-new .vs-rows span b{color:#fff}
-.vs-note{margin-top:auto;padding-top:14px;font-size:13px;line-height:1.6;color:var(--muted)}
-.vs-new .vs-note{color:rgba(255,255,255,.62)}
-@media (max-width:720px){
-  .vs{grid-template-columns:1fr}
-  .vs-old{padding:18px}
-  .vs-new{padding:20px 18px}
-  .vs-num{font-size:36px}
-}
-
 /* ---------- package ---------- */
 .pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(22px,2.2vw,30px)}
 .pkgs article{min-width:0}
 .pkgs figure img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r)}
-.pkgs .qr-frame{aspect-ratio:16/10;background:#FFFFFF;border:1px solid var(--line);border-radius:var(--r);display:flex;align-items:center;justify-content:center}
-.pkgs .qr-frame img{width:clamp(110px,32%,150px);height:auto;aspect-ratio:1/1;border-radius:0}
 .pkgs h3{margin-top:11px;font-size:clamp(19px,1.7vw,23px);font-weight:800;letter-spacing:-.035em;line-height:1.3}
 .pkgs p{margin-top:4px;font-size:15.5px;line-height:1.6;color:var(--body)}
 .process{margin-top:clamp(24px,2.4vw,34px);padding-top:13px;border-top:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
@@ -210,19 +181,13 @@ figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
 }
 
 /* ---------- ops (offline · web · dev) ---------- */
-.ops-lead{margin-top:14px;font-size:16.5px;line-height:1.72;color:var(--body);max-width:74ch}
-.ops-lead b{color:var(--ink);font-weight:700}
-.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(20px,2vw,28px)}
+.ops-lead{margin-top:10px;font-size:16.5px;line-height:1.68;color:var(--body)}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(18px,1.8vw,26px)}
 .ops article{min-width:0}
 .ops article>*{min-width:0}
 .ops figure img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);background:#ECECEC}
 .ops h3{margin-top:11px;font-size:clamp(19px,1.7vw,23px);font-weight:800;letter-spacing:-.035em;line-height:1.3}
 .ops p{margin-top:4px;font-size:15.5px;line-height:1.6;color:var(--body)}
-.ops-ref{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;font-size:15px;line-height:1.7;color:var(--muted)}
-.ops-ref b{color:var(--ink-2);font-weight:600;margin-right:8px}
-.ops-ref a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
-.ops-ref a:hover{text-decoration-thickness:2px}
-.ops-ref .sep{color:var(--faint);margin:0 2px}
 @media (max-width:860px){
   .ops{grid-template-columns:1fr;gap:18px}
   .ops article{display:grid;grid-template-columns:minmax(0,168px) minmax(0,1fr);gap:14px 16px;align-items:center}
@@ -236,8 +201,6 @@ figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
   .ops figure img{aspect-ratio:1/1}
   .ops h3{font-size:17.5px;line-height:1.3}
   .ops p{margin-top:-5px;font-size:14.5px;line-height:1.55}
-  .ops-ref{font-size:14.5px;gap:2px 6px}
-  .ops-ref b{flex-basis:100%;margin-right:0}
 }
 
 /* ---------- pricing ---------- */
@@ -259,6 +222,8 @@ figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
 .plan.pro li b{color:#fff}
 .terms{margin-top:14px;font-size:14.5px;line-height:1.7;color:var(--body)}
 .terms b{color:var(--ink);font-weight:700}
+.pricing-sub{margin-top:10px;font-size:17px;line-height:1.66;color:var(--body)}
+.pricing-sub b{color:var(--ink);font-weight:700}
 @media (max-width:820px){
   .plans{grid-template-columns:1fr}
   .price{font-size:40px}
@@ -348,34 +313,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
     </div>
   </section>
 
-  <!-- ============ PRICE COMPARE ============ -->
-  <section class="sec sec-line" id="compare">
-    <div class="wrap">
-      <header class="shead">
-        <p class="label">견적 비교</p>
-        <div>
-          <h2>기존 제작사 <s class="h2-strike">250만~600만 원, 20~35일</s>.<br> 데이런 스튜디오는 <b>189만 원</b>.</h2>
-        </div>
-      </header>
-
-      <div class="vs">
-        <div class="vs-old">
-          <span class="vs-k">기존 영상 제작사</span>
-          <p class="vs-num"><s>250~600<small>만 원</small></s></p>
-          <div class="vs-rows">
-            <span><b>제작 기간</b>20~35일</span>
-            <span><b>자막·인쇄</b>별도 견적</span>
-          </div>
-        </div>
-        <div class="vs-new">
-          <span class="vs-k">데이런 스튜디오, 부스 스탠다드</span>
-          <p class="vs-num">189<small>만 원</small></p>
-          <p class="vs-meta">최대 69% 절감. 90초 본편, 30초 숏폼, 스틸컷 15장, GIF 3종, 국문 QR 브로슈어까지 한 번에.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ PACKAGE ============ -->
   <section class="sec sec-soft" id="deliver">
     <div class="wrap">
@@ -389,7 +326,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
       <div class="pkgs">
         <article>
           <figure>
-            <img src="img/ref-jh-ibk.jpg" alt="배우 진희정이 IBK기업은행 광고에서 제품을 시연하는 스틸" width="640" height="480" loading="lazy">
+            <img src="img/ref-jh-tefal.jpg" alt="배우 진희정이 테팔 퓨어팝 스티머 광고에서 제품을 들고 웃고 있는 스틸" width="406" height="304" loading="lazy">
           </figure>
           <h3>90초 배우 시연 영상</h3>
           <p>시끄러운 전시장, 목 쉬는 설명 대신 큰 자막과 배우 시연이 3일 내내 영업합니다.</p>
@@ -402,8 +339,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
           <p>국문 큰 자막 기본, 프로는 영문 자막까지. 자사몰 상세페이지·SNS용 GIF 3종과 현장 스틸컷 15장까지 함께 납품합니다.</p>
         </article>
         <article>
-          <figure class="qr-frame">
-            <img src="img/qr-expo.png" alt="부스 배너용 QR 코드. dayirun.github.io/expo 로 연결됩니다." width="370" height="370" loading="lazy">
+          <figure>
+            <img src="img/qr-brochure-card.png" alt="전시회 부스용 QR 브로슈어. 탁상용 스탠드와 X배너에 인쇄된 QR 코드를 스캔하면 모바일 브로슈어로 연결됩니다." width="960" height="600" loading="lazy">
           </figure>
           <h3>버려지는 카탈로그 대신 QR</h3>
           <p>종이 리플렛 대신 QR 스캔 한 번. 제품 소개부터 바이어 견적 문의까지 바로 연결됩니다.</p>
@@ -426,7 +363,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
         <p class="label">레퍼런스</p>
         <div>
           <h2>영상만 찍는 외주 팀이 아닙니다.<br class="d-only"> 오프라인 행사와 웹·개발까지 직접 다룹니다.</h2>
-          <p class="ops-lead">데이런은 교육 플랫폼 세 곳에서 <b>오프라인 특강·설명회·기업 워크샵</b>을 기획·운영하고, <b>사이트·상세페이지 제작과 <span class="nw">웹 구축</span></b>까지 직접 해 왔습니다. 그래서 부스 QR 브로슈어와 현장 동선을 영상과 같은 팀에서 맞춥니다.</p>
+          <p class="ops-lead">오프라인 행사·워크샵 운영부터 웹페이지 기획·개발까지, 현장을 아는 팀이 한 번에 제작합니다.</p>
         </div>
       </header>
 
@@ -436,30 +373,23 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
             <img src="img/ref-ops-lecture.jpg" alt="오프라인 특강·설명회 현장. 강사가 참석자들 앞에서 설명하고 있다." width="960" height="600" loading="lazy">
           </figure>
           <h3>오프라인 행사 기획·운영</h3>
-          <p>특강·설명회를 기획부터 당일 현장 운영까지. 진행 동선을 아는 팀이 부스 동선까지 함께 설계합니다.</p>
+          <p>특강·설명회를 기획부터 현장 운영까지 직접 경험했습니다.</p>
         </article>
         <article>
           <figure>
             <img src="img/ref-ops-workshop.jpg" alt="참석자들이 테이블에 둘러앉아 함께 진행하는 워크샵 현장" width="960" height="600" loading="lazy">
           </figure>
-          <h3>기업 워크샵 직접 진행</h3>
-          <p>사진 몇 장으로 끝나는 워크샵 대신, 직접 진행하고 현장 스케치·인터뷰 영상까지 남깁니다.</p>
+          <h3>기업 워크샵 진행</h3>
+          <p>참여형 워크샵 운영과 현장 영상 촬영을 함께 진행합니다.</p>
         </article>
         <article>
           <figure>
             <img src="img/ref-ops-web.jpg" alt="한국방과후교사아카데미 교육 사이트 화면" width="480" height="300" loading="lazy">
           </figure>
-          <h3>페이지 기획·디자인·개발</h3>
-          <p>교육·쇼핑 플랫폼 웹 구축·운영 경험으로 사이트·상세페이지·QR 브로슈어를 기획·디자인·개발까지 한 번에 만듭니다.</p>
+          <h3>웹페이지 기획·디자인·개발</h3>
+          <p>상세페이지와 부스 QR 브로슈어까지 직접 구축합니다.</p>
         </article>
       </div>
-
-      <p class="ops-ref">
-        <b>운영해 온 교육 플랫폼</b>
-        <a href="https://eduart.co.kr" target="_blank" rel="noopener">eduart.co.kr</a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://eduschool.org" target="_blank" rel="noopener">eduschool.org</a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://aieduschool.co.kr" target="_blank" rel="noopener">aieduschool.co.kr</a>
-      </p>
     </div>
   </section>
 
@@ -543,6 +473,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
         <p class="label">요금</p>
         <div>
           <h2>부스 스탠다드 <b>189만 원</b>,<br class="br-m"> 부스 프로 <b>249만 원</b>.</h2>
+          <p class="pricing-sub">기존 제작사 250~600만 원 대신 <b>189만 원부터</b>. 같은 전시회에는 경쟁 부스와 겹치지 않도록 <b>한 팀만 전담</b>합니다.</p>
         </div>
       </header>
 
@@ -579,7 +510,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
       <div>
         <p class="label">일정 및 견적 문의</p>
         <h2 style="margin-top:10px">전시회 일정과 견적을<br>확인해 드립니다.</h2>
-        <p class="apply-lead">회사명·박람회 일정·제품 설명을 보내주시면 <b>다음 날 바로 회신</b>드립니다. 같은 전시회에는 경쟁 부스와 겹치지 않도록 선착순 1개 팀만 전담 진행합니다.</p>
+        <p class="apply-lead">회사명·박람회 일정·제품 설명을 보내주시면 <b>다음 날 바로 회신</b>드립니다.</p>
         <a class="apply-mail" href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a>
       </div>
 
