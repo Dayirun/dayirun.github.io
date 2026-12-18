@@ -69,6 +69,11 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .sec-white{background:var(--surface);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
 .sec-head{max-width:820px;margin-bottom:clamp(32px,3.8vw,52px)}
 .sec-lead{margin-top:16px;font-size:16.5px;line-height:1.68;color:var(--body);max-width:42em}
+.sec-vs{display:flex;flex-direction:column;gap:5px;margin-top:18px;max-width:44em;font-size:clamp(16px,1.4vw,19px);line-height:1.5;letter-spacing:-.022em}
+.sec-vs .sec-vs-old{font-weight:500;color:var(--faint)}
+.sec-vs .sec-vs-new{font-weight:800;color:var(--ink)}
+.sec-vs .sec-vs-new b{color:var(--accent);font-weight:800}
+@media (max-width:720px){.sec-vs{gap:4px;font-size:16px;line-height:1.52}}
 
 /* ---------- header ---------- */
 .top{position:sticky;top:0;z-index:60;background:rgba(250,250,247,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -593,13 +598,16 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
       <div class="sec-head">
         <p class="eyebrow">02 — 패키지 구성</p>
         <h2>부스에서 쓰는 것 세 가지를,<br class="br-d"> 한 번에 묶었습니다.</h2>
-        <p class="sec-lead">부스 참가는 이미 수백~수천만 원. 모니터에 슬라이드가 도는 사이, 옆 부스는 시연 영상을 틉니다.</p>
+        <p class="sec-vs">
+          <span class="sec-vs-old">슬라이드만 도는 부스, 발길이 지나갑니다.</span>
+          <span class="sec-vs-new">배우가 시연하는 <b>90초 영상</b>, 바이어가 멈춰 섭니다.</span>
+        </p>
       </div>
 
       <div class="cards3">
         <article class="dcard">
           <div class="dcard-vis vis-video">
-            <img src="img/still-field.jpg" alt="배우 MC 90초 시연 영상 예시 스틸 — 큰 자막">
+            <img src="img/ref-jh-ibk.jpg" alt="배우 진희정 IBK기업은행 카페 편 광고 스틸 — 90초 시연 영상 예시" width="640" height="480">
             <span class="vis-badge">16:9 · 90초</span>
             <span class="vis-sub">부스에서 가장 먼저 보이는 90초</span>
           </div>
