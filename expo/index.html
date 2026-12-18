@@ -570,6 +570,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
   if (form){
     var err = form.querySelector('.f-err');
     var res = form.querySelector('.f-result');
+    var submitBtn = form.querySelector('button[type="submit"]');
+    var defaultBtnText = submitBtn ? submitBtn.textContent : '일정 확인 요청하기';
     function buildMsg(d){
       var lines = ['[전시회 부스 영상 제작 일정 문의]'];
       lines.push('회사명/담당자: ' + d.company);
@@ -605,11 +607,47 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
       }
       err.hidden = true;
       var msg = buildMsg(data);
-      form.querySelector('.f-msg').textContent = msg;
-      form.querySelector('.f-mail').setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[전시회 부스 영상 제작 일정 문의] ' + data.company) + '&body=' + encodeURIComponent(msg));
-      res.hidden = false;
-      try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function(){}); } catch(_e){}
-      try { res.scrollIntoView({behavior: 'smooth', block: 'nearest'}); } catch(_e){}
+      var titleEl = form.querySelector('.f-result-title');
+      var msgEl = form.querySelector('.f-msg');
+      var actionsEl = form.querySelector('.f-actions');
+      var mailEl = form.querySelector('.f-mail');
+      if (submitBtn){ submitBtn.disabled = true; submitBtn.textContent = '접수 중...'; }
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({
+          access_key: '3f823953-1377-4fb3-aa27-577e40168faf',
+          subject: '[전시회 부스 영상 제작 일정 문의] ' + data.company,
+          from_name: '데이런 스튜디오 (전시회 문의)',
+          email: data.contact,
+          회사명_담당자: data.company,
+          박람회명_납품일: data.expo,
+          제품_설명: data.product,
+          희망_패키지: data.plan,
+          message: msg
+        })
+      }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok && j.success, j: j}; }); })
+        .then(function(out){
+          if (out.ok){
+            titleEl.textContent = '문의가 정상 접수되었습니다. 일정 확인 후 다음 날 바로 회신드리겠습니다.';
+            msgEl.textContent = msg;
+            if (actionsEl) actionsEl.hidden = true;
+            res.hidden = false;
+            form.reset();
+          } else {
+            throw new Error((out.j && out.j.message) || 'submit_failed');
+          }
+        }).catch(function(){
+          titleEl.textContent = '자동 접수가 지연되어 아래 링크로 메일 앱을 열거나 내용을 복사해 dayirundayirun@gmail.com 으로 보내 주세요.';
+          msgEl.textContent = msg;
+          if (actionsEl) actionsEl.hidden = false;
+          if (mailEl) mailEl.setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[전시회 부스 영상 제작 일정 문의] ' + data.company) + '&body=' + encodeURIComponent(msg));
+          res.hidden = false;
+          try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function(){}); } catch(_e){}
+        }).finally(function(){
+          if (submitBtn){ submitBtn.disabled = false; submitBtn.textContent = defaultBtnText; }
+          try { res.scrollIntoView({behavior: 'smooth', block: 'nearest'}); } catch(_e){}
+        });
     });
   }
 })();
