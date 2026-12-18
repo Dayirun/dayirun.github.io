@@ -88,10 +88,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 
 /* ---------- hero ---------- */
 .hero{padding:clamp(44px,4.8vw,72px) 0 clamp(60px,6vw,88px);background:radial-gradient(52% 48% at 88% 4%,rgba(14,107,76,.06),transparent 72%),var(--bg)}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px 0 5px;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--accent-deep);font-size:14px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.hero-badge b{display:inline-flex;align-items:center;height:29px;padding:0 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:0}
-.hero-badge i{flex:none;width:3px;height:3px;border-radius:50%;background:var(--accent);opacity:.55}
-.hero h1{margin-top:clamp(20px,2.2vw,28px);font-size:clamp(30px,4.4vw,62px);font-weight:800;line-height:1.17;letter-spacing:-.042em}
+.hero h1{margin-top:0;font-size:clamp(30px,4.4vw,62px);font-weight:800;line-height:1.17;letter-spacing:-.042em}
 .hero h1 .hl{display:block}
 .h1-old{color:#9D9A90;font-weight:700;text-decoration:line-through;text-decoration-thickness:.055em;text-decoration-color:#B8B4A9}
 .h1-em{font-style:normal;color:var(--accent);background:linear-gradient(180deg,transparent 64%,var(--accent-soft-2) 64%,var(--accent-soft-2) 94%,transparent 94%);padding:0 .03em;margin:0 -.03em}
@@ -131,8 +128,6 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 @media (max-width:720px){
   .br-d{display:none}
   .br-m{display:inline}
-  .hero-badge{height:34px;padding:0 12px 0 4px;gap:8px;font-size:12px}
-  .hero-badge b{height:26px;padding:0 10px;font-size:11.5px}
   .hero h1{font-size:clamp(27px,7.8vw,34px);line-height:1.2}
   .hero-checks{margin-top:20px}
   .hero-checks li{font-size:15px;gap:9px}
@@ -505,14 +500,11 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap">
-      <div class="hero-head">
-        <span class="hero-badge"><b>전시회 부스 패키지 전문</b><i aria-hidden="true"></i>박람회 회차당 딱 3팀만</span>
-        <h1>
-          <span class="hl">전시회 개막 전,</span>
-          <span class="hl">부스 모니터에 틀<br class="br-m"> <em class="h1-em"><span class="nw">90초 시연 영상</span></em>,</span>
-          <span class="hl">배우 MC로 <span class="nw">189만 원</span>.</span>
-        </h1>
-      </div>
+      <h1>
+        <span class="hl">전시회 개막 전,</span>
+        <span class="hl">부스 모니터에 틀<br class="br-m"> <em class="h1-em"><span class="nw">90초 시연 영상</span></em>,</span>
+        <span class="hl">배우 MC로 <span class="nw">189만 원</span>.</span>
+      </h1>
 
       <div class="hero-body">
         <div class="hero-copy">
