@@ -203,6 +203,35 @@ figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
   .video.portrait{max-width:190px}
 }
 
+/* ---------- ops (offline · web · dev) ---------- */
+.ops-lead{margin-top:14px;font-size:16.5px;line-height:1.72;color:var(--body);max-width:74ch}
+.ops-lead b{color:var(--ink);font-weight:700}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,32px);margin-top:clamp(20px,2vw,28px)}
+.ops article{min-width:0}
+.ops article>*{min-width:0}
+.ops figure img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);background:#ECECEC}
+.ops h3{margin-top:11px;font-size:clamp(19px,1.7vw,23px);font-weight:800;letter-spacing:-.035em;line-height:1.3}
+.ops p{margin-top:4px;font-size:15.5px;line-height:1.6;color:var(--body)}
+.ops-ref{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.7;color:var(--muted)}
+.ops-ref b{color:var(--ink-2);font-weight:600;margin-right:6px}
+.ops-ref span{white-space:nowrap}
+@media (max-width:860px){
+  .ops{grid-template-columns:1fr;gap:18px}
+  .ops article{display:grid;grid-template-columns:minmax(0,168px) minmax(0,1fr);gap:14px 16px;align-items:center}
+  .ops figure{grid-row:span 2}
+  .ops h3{margin-top:0}
+  .ops p{margin-top:-8px;grid-column:2}
+}
+@media (max-width:560px){
+  .ops{gap:14px}
+  .ops article{grid-template-columns:104px minmax(0,1fr);gap:11px 14px}
+  .ops figure img{aspect-ratio:1/1}
+  .ops h3{font-size:17.5px;line-height:1.3}
+  .ops p{margin-top:-5px;font-size:14.5px;line-height:1.55}
+  .ops-ref{font-size:13px}
+  .ops-ref span{white-space:normal}
+}
+
 /* ---------- pricing ---------- */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.2vw,32px);margin-top:clamp(20px,2vw,26px)}
 .plan{padding:clamp(20px,2vw,26px);background:#FFFFFF;border:1px solid var(--ink);border-radius:var(--r);display:flex;flex-direction:column;min-width:0}
@@ -363,7 +392,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
             <img src="img/ref-jh-drgroot.jpg" alt="배우 진희정이 닥터그루트 광고에서 웃고 있는 스틸" width="640" height="480" loading="lazy">
           </figure>
           <h3>행사 후 썩지 않는 소스</h3>
-          <p>국·영문 자막은 기본. 자사몰 상세페이지·SNS용 GIF 3종과 현장 스틸컷 15장까지 함께 납품합니다.</p>
+          <p>국문 큰 자막 기본, 프로는 영문 자막까지. 자사몰 상세페이지·SNS용 GIF 3종과 현장 스틸컷 15장까지 함께 납품합니다.</p>
         </article>
         <article>
           <figure class="qr-frame">
@@ -456,6 +485,45 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
     </div>
   </section>
 
+  <!-- ============ OPERATIONS & WEB ============ -->
+  <section class="sec sec-line" id="ops">
+    <div class="wrap">
+      <header class="shead">
+        <p class="label">운영·웹·개발</p>
+        <div>
+          <h2>영상만 찍는 외주 팀이 아닙니다.<br class="d-only"> 오프라인 행사와 웹·개발까지 직접 다룹니다.</h2>
+          <p class="ops-lead">데이런은 교육 플랫폼 세 곳에서 <b>오프라인 특강·설명회·기업 워크샵</b>을 기획·운영하고, <b>사이트·상세페이지 제작과 <span class="nw">웹 구축</span></b>까지 직접 해 왔습니다. 그래서 부스 QR 브로슈어와 현장 동선을 영상과 같은 팀에서 맞춥니다.</p>
+        </div>
+      </header>
+
+      <div class="ops">
+        <article>
+          <figure>
+            <img src="img/ref-ops-lecture.jpg" alt="오프라인 특강·설명회 현장. 강사가 참석자들 앞에서 설명하고 있다." width="960" height="600" loading="lazy">
+          </figure>
+          <h3>오프라인 행사 기획·운영</h3>
+          <p>특강·설명회를 기획부터 당일 현장 운영까지. 진행 동선을 아는 팀이 부스 동선까지 함께 설계합니다.</p>
+        </article>
+        <article>
+          <figure>
+            <img src="img/ref-ops-workshop.jpg" alt="참석자들이 테이블에 둘러앉아 함께 진행하는 워크샵 현장" width="960" height="600" loading="lazy">
+          </figure>
+          <h3>기업 워크샵 직접 진행</h3>
+          <p>사진 몇 장으로 끝나는 워크샵 대신, 직접 진행하고 현장 스케치·인터뷰 영상까지 남깁니다.</p>
+        </article>
+        <article>
+          <figure>
+            <img src="img/ref-ops-web.jpg" alt="한국방과후교사아카데미 교육 사이트 화면" width="480" height="300" loading="lazy">
+          </figure>
+          <h3>페이지 기획·디자인·개발</h3>
+          <p>교육·쇼핑 플랫폼 웹 구축·운영 경험으로 사이트·상세페이지·QR 브로슈어를 기획·디자인·개발까지 한 번에 만듭니다.</p>
+        </article>
+      </div>
+
+      <p class="ops-ref"><b>운영해 온 교육 플랫폼</b> <span>한국창업부업아카데미 eduart.co.kr</span> · <span>한국방과후교사아카데미 eduschool.org</span> · <span>한국AI창업부업아카데미 aieduschool.co.kr</span></p>
+    </div>
+  </section>
+
   <!-- ============ PRICING ============ -->
   <section class="sec sec-soft" id="pricing">
     <div class="wrap">
@@ -489,7 +557,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
         </article>
       </div>
 
-      <p class="terms"><b>전자세금계산서 발행</b>, <b>선결제 50%·납품 후 50%</b>. 수정 1회, 배우 초상권 1년, 반나절 촬영 기준.</p>
+      <p class="terms"><b>전자세금계산서 발행</b>, <b>선결제 50%·납품 후 50%</b>. 수정 2회, 배우 초상권 1년, 반나절 촬영 기준.</p>
     </div>
   </section>
 
@@ -499,7 +567,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
       <div>
         <p class="label">일정 및 견적 문의</p>
         <h2 style="margin-top:10px">전시회 일정과 견적을<br>확인해 드립니다.</h2>
-        <p class="apply-lead">회사명·박람회 일정·제품 설명을 보내주시면 <b>다음 날 바로 회신</b>드립니다. 회차당 3팀만 수주하며, 일정이 겹치면 진행이 어려울 수 있습니다.</p>
+        <p class="apply-lead">회사명·박람회 일정·제품 설명을 보내주시면 <b>다음 날 바로 회신</b>드립니다. 같은 전시회에는 경쟁 부스와 겹치지 않도록 선착순 1개 팀만 전담 진행합니다.</p>
         <a class="apply-mail" href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a>
       </div>
 
