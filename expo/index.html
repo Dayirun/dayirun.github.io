@@ -9,7 +9,7 @@
 <meta property="og:description" content="기존 제작사 250만~600만 원·20~35일 → 데이런 스튜디오 189만/249만 원. 기획·배우·촬영·편집·웹이 한 팀으로 움직여 영상·자막·QR 브로슈어·인쇄용 파일까지 한 번에. 박람회 회차당 딱 3팀.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dayirun.github.io/expo/">
-<meta property="og:image" content="https://dayirun.github.io/expo/img/monitor-still.jpg">
+<meta property="og:image" content="https://dayirun.github.io/expo/img/ref-jh-pulmuwon.jpg">
 <meta name="theme-color" content="#FAFAF7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161614'/%3E%3Ctext x='32' y='44' font-family='Pretendard,Arial,sans-serif' font-size='34' font-weight='800' fill='%23FAFAF7' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -55,11 +55,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 /* ---------- shared ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#FAFAF7;font-size:15.5px;font-weight:700;letter-spacing:-.015em;line-height:1;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
 .btn:hover{background:#2E2D29;border-color:#2E2D29}
-.btn-ar{font-weight:500;transition:transform .2s}
-.btn:hover .btn-ar{transform:translateX(3px)}
 .btn-full{width:100%}
-.btn-line{background:transparent;color:var(--ink);border-color:var(--line-strong)}
-.btn-line:hover{background:transparent;border-color:var(--ink)}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.11em;color:var(--accent)}
 .eyebrow::before{content:"";width:18px;height:1.5px;border-radius:2px;background:currentColor;opacity:.6}
 .eyebrow-light{color:#7FCBAA}
@@ -105,16 +101,14 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .hero-checks .ck{flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center}
 .hero-checks .ck svg{display:block}
 .hero-checks li small{display:block;font-size:13.5px;font-weight:500;color:var(--muted);letter-spacing:-.01em;line-height:1.5;margin-top:2px}
-.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
-.hero-cta .btn{height:58px;padding:0 34px;border-radius:12px;font-size:17px}
-.hero-cta-note{font-size:13.5px;color:var(--muted);line-height:1.5}
+.hero-cta{margin-top:26px}
+.hero-cta-note{font-size:14px;color:var(--muted);line-height:1.6}
+.hero-cta-note b{color:var(--ink-2)}
 .hero-visual{width:100%;max-width:460px;justify-self:end}
 .monitor{position:relative;padding:12px 12px 14px;background:#1B1B19;border-radius:18px;box-shadow:0 30px 50px -34px rgba(22,22,20,.55)}
 .monitor-screen{position:relative;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:#0E0E0D}
 .monitor-screen img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .monitor-screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,transparent 28%,transparent 72%,rgba(0,0,0,.42) 100%)}
-.monitor-tag{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:999px;background:rgba(250,250,247,.92);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.01em}
-.monitor-tag i{width:6px;height:6px;border-radius:50%;background:#D33B2C;display:inline-block}
 .monitor-sub{position:absolute;left:16px;right:16px;bottom:34px;z-index:2;text-align:center;color:#FAFAF7;font-size:clamp(12.5px,1.05vw,15px);font-weight:800;letter-spacing:-.02em;line-height:1.35;text-shadow:0 2px 10px rgba(0,0,0,.85)}
 .monitor-cap{position:absolute;left:14px;right:14px;bottom:11px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#FAFAF7;font-size:11.5px;font-weight:600;letter-spacing:-.01em}
 .monitor-bar{height:4px;border-radius:99px;background:rgba(250,250,247,.28);flex:1;overflow:hidden}
@@ -124,7 +118,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .hero-qr img{flex:none;width:62px;height:62px;border-radius:8px;border:1px solid var(--line-2)}
 .hero-qr-k{display:block;font-size:13.5px;font-weight:700;letter-spacing:-.02em;line-height:1.4}
 .hero-qr-s{display:block;margin-top:3px;font-size:12px;color:var(--muted);line-height:1.5}
-.hero-qr a{margin-left:auto;flex:none;font-size:12px;font-weight:700;color:var(--accent);border-bottom:1px solid var(--accent-line);padding-bottom:1px;white-space:nowrap}
+.hero-qr-url{margin-left:auto;flex:none;font-size:12px;color:var(--muted);white-space:nowrap}
 @media (max-width:960px){
   .hero-body{grid-template-columns:1fr;gap:36px}
   .hero-visual{justify-self:start;max-width:460px}
@@ -137,22 +131,16 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
   .hero-checks{margin-top:20px}
   .hero-checks li{font-size:15px;gap:9px}
   .hero-checks .ck{width:20px;height:20px}
-  .hero-cta{margin-top:24px}
-  .hero-cta .btn{width:100%;padding:0 20px;font-size:16px;height:56px}
+  .hero-cta{margin-top:22px}
   .hero-visual{max-width:none}
   .hero-qr{padding:10px 12px 10px 10px;gap:12px}
   .hero-qr img{width:54px;height:54px}
-  .hero-qr a{display:none}
+  .hero-qr-url{display:none}
 }
 
 /* ---------- 01 quote ---------- */
 .sec-quote{background:var(--surface);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);text-align:center}
 .quote-in{max-width:1000px}
-.seg{display:inline-flex;gap:5px;padding:5px;margin-top:clamp(26px,3vw,38px);background:var(--tint);border-radius:999px}
-.seg button{border:0;background:transparent;height:42px;padding:0 22px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.02em;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
-.seg button:hover{color:var(--ink)}
-.seg button.is-on{background:var(--ink);color:#FAFAF7}
-.seg .seg-s{display:none}
 .versus-panel{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.18fr);align-items:center;gap:clamp(18px,2.8vw,40px);margin-top:clamp(26px,3vw,42px);padding:clamp(28px,3.4vw,46px) clamp(22px,3.4vw,48px);background:linear-gradient(180deg,#fff 0%,#FCFBF7 100%);border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 60px -48px rgba(22,22,20,.28)}
 .vs-old{display:flex;flex-direction:column;gap:16px;align-items:center}
 .vs-item{display:flex;flex-direction:column;align-items:center}
@@ -165,19 +153,18 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .vs-num.old span{font-size:clamp(14px,1.3vw,18px)}
 .vs-num.old.sm strong{font-size:clamp(24px,2.5vw,36px)}
 .vs-num.old.sm span{font-size:clamp(12px,1.1vw,16px)}
-.vs-arrow{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:18px;font-weight:600;color:#A5A298;line-height:1}
+.vs-arrow{display:grid;place-items:center;font-size:24px;font-weight:500;color:#B3AFA4;line-height:1}
 .vs-ours{display:flex;flex-direction:column;align-items:center;padding:6px 0}
 .vs-ours .vs-k{color:var(--accent);font-size:14.5px}
 .vs-num.ours-num{margin-top:8px;color:var(--ink)}
 .vs-num.ours-num strong{font-size:clamp(74px,8vw,112px);letter-spacing:-.055em}
 .vs-num.ours-num span{font-size:clamp(20px,1.9vw,27px)}
-.save-pill{display:inline-flex;align-items:center;justify-content:center;margin-top:14px;padding:10px 20px;border-radius:999px;background:var(--accent);color:#fff;font-size:clamp(14.5px,1.25vw,17px);font-weight:700;letter-spacing:-.02em;line-height:1.2;white-space:nowrap;box-shadow:0 14px 24px -16px rgba(14,107,76,.7)}
+.save-line{display:block;margin-top:14px;font-size:clamp(15px,1.3vw,17.5px);font-weight:700;letter-spacing:-.02em;line-height:1.35;color:var(--accent);text-align:center}
+.vs-more{margin-top:8px;font-size:12.5px;color:var(--muted);line-height:1.55;text-align:center;max-width:26em}
 .vs-sub{margin-top:22px;font-size:15px;color:var(--muted);line-height:1.6}
 .vs-desc{margin-top:14px;font-size:13px;color:var(--muted);line-height:1.55;text-align:center;max-width:24em}
 @media (max-width:720px){.vs-desc{font-size:12px;margin-top:10px}}
 .fine{margin-top:12px;font-size:12.5px;color:var(--faint);line-height:1.65}
-.swap{animation:swap .28s ease}
-@keyframes swap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .cmp-table{width:100%;margin-top:clamp(28px,3vw,40px);border-collapse:collapse;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:14px 18px;font-size:14px;line-height:1.5;border-bottom:1px solid var(--line-2);vertical-align:middle}
 .cmp-table tr:last-child th,.cmp-table tr:last-child td{border-bottom:0}
@@ -187,20 +174,16 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .cmp-table td.old{color:var(--faint);text-decoration:line-through;text-decoration-thickness:1.5px}
 .cmp-table td.ours{font-weight:700;color:var(--accent-deep)}
 @media (max-width:720px){
-  .seg{display:grid;grid-template-columns:repeat(2,1fr);width:100%;max-width:420px;border-radius:20px;margin-top:24px}
-  .seg button{padding:0 8px;font-size:13.5px;height:40px}
-  .seg .seg-l{display:none}
-  .seg .seg-s{display:inline}
   .versus-panel{grid-template-columns:1fr;gap:14px;padding:22px 16px 24px;border-radius:20px}
   .vs-old{flex-direction:row;justify-content:center;align-items:flex-start;gap:22px}
   .vs-num.old strong{font-size:27px}
   .vs-num.old span{font-size:13px}
   .vs-num.old.sm strong{font-size:23px}
   .vs-num.old.sm span{font-size:12px}
-  .vs-arrow{transform:rotate(90deg);width:34px;height:34px;font-size:14px;margin:0 auto}
+  .vs-arrow{transform:rotate(90deg);font-size:20px;margin:0 auto}
   .vs-num.ours-num strong{font-size:80px}
   .vs-num.ours-num span{font-size:22px}
-  .save-pill{padding:9px 16px;font-size:14.5px}
+  .save-line{font-size:15px}
   .vs-sub{font-size:14px;margin-top:18px}
   .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .cmp-table{min-width:0;width:100%;table-layout:fixed}
@@ -215,7 +198,6 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .dcard{display:flex;flex-direction:column;min-height:280px;padding:30px 30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
 .dcard-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:auto;min-height:30px}
 .dnum{font-size:14px;font-weight:700;color:var(--faint);letter-spacing:.04em}
-.gift-badge{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
 .dcard h3{margin-top:22px;font-size:clamp(19px,1.72vw,23px);font-weight:800;line-height:1.35;letter-spacing:-.03em}
 .dcard p{margin-top:10px;font-size:14.5px;line-height:1.65;color:var(--body)}
 .dcard-gift{background:linear-gradient(180deg,#F2F8F4 0%,#E8F3EE 100%);border-color:var(--accent-line)}
@@ -256,7 +238,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .film-row dt{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--accent);padding-top:6px}
 .film-row dd{margin:0}
 .film-row dd b{font-weight:700;color:var(--ink)}
-.actor-award{display:inline-flex;align-items:center;gap:6px;margin-top:10px;align-self:flex-start;padding:5px 10px;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--accent-deep);font-size:11.5px;font-weight:700;letter-spacing:-.01em}
+.actor-award{margin-top:10px;font-size:12px;font-weight:700;letter-spacing:-.01em;line-height:1.5;color:var(--accent-deep)}
 .actor-note{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;margin-bottom:20px;padding:16px 20px;background:var(--tint);border:1px solid var(--line);border-radius:14px}
 .actor-note b{flex:none;display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
 .actor-note b i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px}
@@ -277,7 +259,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
   .actor-edu{font-size:12px;margin-top:3px}
   .film-row{font-size:12px;line-height:1.5;margin-top:8px}
   .film-row dt{padding-top:4px;font-size:11px}
-  .actor-award{font-size:11px;padding:4px 9px;margin-top:8px}
+  .actor-award{font-size:11.5px;margin-top:8px}
   .actor-note{padding:14px 16px;gap:6px;margin-bottom:16px}
   .actor-note b{font-size:13.5px}
   .actor-note span{font-size:12.5px}
@@ -289,7 +271,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .vcard-frame.portrait video{aspect-ratio:9/16;object-fit:contain;max-height:540px}
 .vcard-frame.wide video{aspect-ratio:16/9;object-fit:cover}
 .vcard-body{padding:18px 22px 22px}
-.vtag{display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-deep);font-size:11.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.vtag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--accent);white-space:nowrap}
 .vcard h3{margin-top:10px;font-size:18px;font-weight:800;line-height:1.4;letter-spacing:-.03em}
 .vcard p{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--muted)}
 .vmeta{margin-top:12px;font-size:12px;color:var(--faint);letter-spacing:0}
@@ -300,13 +282,12 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .prod h3{margin-top:8px;font-size:clamp(19px,1.7vw,22px);font-weight:800;letter-spacing:-.03em;line-height:1.35}
 .prod h3 em{font-style:normal;color:var(--muted);font-weight:600;font-size:.8em;letter-spacing:0}
 .prod p{margin-top:8px;font-size:13.5px;line-height:1.62;color:var(--body)}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.chip{display:inline-flex;align-items:center;height:28px;padding:0 11px;border-radius:999px;background:var(--tint);border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:12px;font-size:12.5px;font-weight:600;line-height:1.7;color:var(--muted)}
+.chip{white-space:nowrap}
+.chip+.chip::before{content:"·";margin:0 7px;color:var(--faint)}
 .prod .chips{margin-bottom:18px}
-.prod-link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#FAFAF7;font-size:13.5px;font-weight:700;white-space:nowrap;transition:background .2s}
-.prod-link:hover{background:#2E2D29}
-.prod-link .btn-ar{transition:transform .2s}
-.prod-link:hover .btn-ar{transform:translateX(3px)}
+.prod-link{margin-top:auto;display:inline-block;font-size:13.5px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--line-strong);transition:color .2s,text-decoration-color .2s}
+.prod-link:hover{color:var(--accent-deep);text-decoration-color:var(--accent)}
 .cast-callout{display:flex;align-items:baseline;gap:10px 18px;flex-wrap:wrap;margin-top:22px;padding:6px 0 6px 20px;border-left:3px solid var(--accent)}
 .cast-callout strong{font-size:clamp(18px,1.8vw,24px);font-weight:800;letter-spacing:-.035em;line-height:1.4}
 .cast-callout span{font-size:14px;color:var(--muted);line-height:1.6}
@@ -323,8 +304,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .plan:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:0 24px 40px -30px rgba(27,27,25,.32)}
 .plan-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .plan-name{font-size:15px;font-weight:700;color:var(--ink-2);letter-spacing:-.02em}
-.plan-badge{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;background:var(--tint);color:var(--ink-2);font-size:11.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
-.plan-badge-deal{background:var(--accent-soft);color:var(--accent-deep)}
+.plan-flag{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink-2);white-space:nowrap}
 .plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 5px;margin-top:24px;line-height:1}
 .plan-price strong{font-size:clamp(40px,3.7vw,52px);font-weight:800;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
 .plan-price span{font-size:18px;font-weight:700}
@@ -334,7 +314,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .plan-note span{display:block;margin-top:6px}
 .plan-feat{background:var(--ink);border-color:var(--ink);color:#FAFAF7}
 .plan-feat .plan-name{color:rgba(250,250,247,.72)}
-.plan-feat .plan-badge{background:#FAFAF7;color:var(--ink)}
+.plan-feat .plan-flag{color:rgba(250,250,247,.72)}
 .plan-feat .plan-price em{color:rgba(250,250,247,.62)}
 .plan-feat .plan-note{color:rgba(250,250,247,.68)}
 .plan-feat .plan-note b{color:#FFFFFF}
@@ -376,8 +356,8 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .f-result{margin-top:18px;padding-top:18px;border-top:1px dashed var(--line-strong)}
 .f-result-title{font-size:12.5px;font-weight:600;color:var(--ink)}
 .f-msg{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--tint);font-family:inherit;font-size:12.5px;line-height:1.65;color:var(--ink-2);white-space:pre-wrap;word-break:break-word}
-.f-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.f-actions .btn{flex:1 1 auto;height:42px;padding:0 14px;font-size:13px}
+.f-actions{margin-top:12px;font-size:13.5px;line-height:1.6}
+.f-actions a{color:var(--accent-deep);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:520px){.field-row{grid-template-columns:1fr;gap:0}}
 .faq-wrap{margin-top:clamp(36px,4vw,52px);padding:clamp(26px,3vw,36px) 0 clamp(36px,4vw,48px);border-top:1px solid rgba(250,250,247,.14)}
 .faq-h{margin:0 0 14px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;color:rgba(250,250,247,.52)}
@@ -411,15 +391,13 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 .dcard-vis>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cards3 .dcard-top{margin-bottom:0}
 .vis-video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,transparent 26%,transparent 56%,rgba(0,0,0,.66) 100%)}
-.vis-badge{position:absolute;top:10px;left:10px;z-index:2;display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:999px;background:rgba(250,250,247,.94);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.01em}
 .vis-sub{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;text-align:center;color:#fff;font-size:13.5px;font-weight:800;line-height:1.35;letter-spacing:-.02em;text-shadow:0 2px 10px rgba(0,0,0,.8)}
 .vis-subs{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px 16px;background:radial-gradient(90% 80% at 100% 0%,rgba(14,107,76,.42) 0%,transparent 60%),linear-gradient(160deg,#171715 0%,#131311 100%)}
-.vis-subs .vis-badge{position:static;align-self:flex-start;margin-bottom:2px;background:rgba(250,250,247,.12);color:#8FD9BC}
-.sub-row{display:flex;align-items:flex-start;gap:8px}
-.sub-lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:21px;padding:0 6px;border-radius:6px;background:rgba(250,250,247,.13);color:#9be0bf;font-size:10.5px;font-weight:700;letter-spacing:.02em}
+.sub-row{display:flex;align-items:baseline;gap:8px}
+.sub-lang{flex:none;min-width:34px;font-size:11px;font-weight:700;letter-spacing:.04em;line-height:1.55;color:#8FD9BC}
 .sub-line{font-size:13px;font-weight:700;line-height:1.45;color:#FAFAF7;letter-spacing:-.015em}
 .sub-line.en{font-weight:600;color:rgba(250,250,247,.88)}
-.sub-note{margin-top:2px;padding-left:44px;font-size:10.5px;color:rgba(250,250,247,.48);letter-spacing:-.01em}
+.sub-note{margin-top:2px;padding-left:42px;font-size:10.5px;color:rgba(250,250,247,.48);letter-spacing:-.01em}
 .vis-qr{display:flex;align-items:center;justify-content:center;gap:14px;background:radial-gradient(110% 90% at 88% 8%,#DFEFE7 0%,transparent 58%),var(--tint)}
 .phone-mock{position:relative;flex:none;width:94px;aspect-ratio:9/18.4;padding:8px 5px 6px;border-radius:13px;background:#161614;box-shadow:0 18px 24px -14px rgba(22,22,20,.5);display:flex;flex-direction:column;gap:3px}
 .phone-notch{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:20px;height:3.5px;border-radius:99px;background:#3B3B36}
@@ -428,7 +406,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 .pm-body{display:flex;flex-direction:column;gap:1px;padding:1px 2px}
 .pm-k{font-size:6.5px;font-weight:700;color:#7FD1AF;letter-spacing:.02em}
 .pm-t{font-size:9px;font-weight:800;color:#FAFAF7;letter-spacing:-.01em;line-height:1.2}
-.pm-btn{margin-top:3px;display:flex;align-items:center;justify-content:center;height:15px;border-radius:4px;background:#0E6B4C;color:#fff;font-size:6.5px;font-weight:700}
 .qr-chip{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 11px 9px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:0 14px 20px -16px rgba(22,22,20,.4)}
 .qr-chip img{width:64px;height:64px;border-radius:5px}
 .qr-chip span{font-size:9.5px;font-weight:700;line-height:1.35;color:var(--ink-2);text-align:center;letter-spacing:-.01em}
@@ -447,8 +424,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 .bm-screen{position:relative;aspect-ratio:16/9;border:clamp(7px,.8vw,11px) solid #1B1B19;border-radius:14px;overflow:hidden;background:#0E0E0D;box-shadow:0 34px 46px -30px rgba(22,22,20,.6)}
 .bm-screen img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .bm-screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.16) 0%,transparent 30%,transparent 55%,rgba(0,0,0,.6) 100%)}
-.bm-tag{position:absolute;top:10px;left:10px;z-index:2;display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 8px;border-radius:999px;background:rgba(250,250,247,.92);color:var(--ink);font-size:10px;font-weight:700}
-.bm-tag i{width:5px;height:5px;border-radius:50%;background:#D33B2C}
 .bm-sub{position:absolute;left:12px;right:12px;bottom:30px;z-index:2;text-align:center;color:#fff;font-size:clamp(13px,1.2vw,16px);font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 10px rgba(0,0,0,.75)}
 .bm-cap{position:absolute;left:12px;right:12px;bottom:10px;z-index:2;display:flex;align-items:center;gap:10px;color:#FAFAF7;font-size:9.5px;font-weight:600}
 .bm-bar{flex:1;height:3px;border-radius:99px;background:rgba(250,250,247,.28);overflow:hidden}
@@ -517,7 +492,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <div class="hero-copy">
           <p class="hero-sub">배우 MC 시연·<span class="nw">국·영문 자막</span>·<span class="nw">QR 모바일 브로슈어</span>를 한 번에. 기존 제작사 <s>250만~600만 원 · 20~35일</s> 대신 <span class="nw">189만 원</span>. <b>기획·배우·촬영·편집·웹이 한 팀으로 움직여서 가능합니다.</b></p>
           <div class="hero-cta">
-            <a class="btn" href="#apply">빠른 일정 문의하기 <span class="btn-ar" aria-hidden="true">→</span></a>
             <span class="hero-cta-note">문의 접수 후 빠른 일정 확인<br><b>다음 날 바로 회신 · 즉시 착수</b> · 회차당 딱 3팀</span>
           </div>
         </div>
@@ -525,8 +499,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <div class="hero-visual">
           <div class="monitor" role="img" aria-label="부스 모니터에 재생되는 배우 MC 90초 시연 영상 예시">
             <div class="monitor-screen">
-              <span class="monitor-tag"><i aria-hidden="true"></i>부스 모니터 · 90초 시연</span>
-              <img src="img/monitor-still.jpg" alt="배우 진희정과 시네마 카메라 — 90초 시연 영상 현장 컷">
+              <img src="img/ref-jh-pulmuwon.jpg" alt="배우 진희정 제품 시연 스틸 — 90초 시연 영상 예시 컷">
               <p class="monitor-sub">제품의 핵심을 90초에 담았습니다</p>
               <div class="monitor-cap"><span>배우 MC 시연 · 큰 자막</span><div class="monitor-bar"><i></i></div><span>01:12 / 01:30</span></div>
             </div>
@@ -538,7 +511,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
               <span class="hero-qr-k">부스 배너 QR → 모바일 브로슈어</span>
               <span class="hero-qr-s">찍으면 제품·연락처·부스 위치가 열립니다.</span>
             </div>
-            <a href="https://dayirun.github.io/expo/">미리 보기</a>
+            <span class="hero-qr-url">dayirun.github.io/expo</span>
           </div>
         </div>
       </div>
@@ -549,12 +522,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
   <section class="sec sec-quote" id="compare">
     <div class="wrap quote-in">
       <p class="eyebrow">01 — 견적 비교</p>
-      <h2>기존 제작사 <s class="h1-old"><span class="nw">250만~600만 원 · 20~35일</span></s>,<br class="br-d"><br class="br-m">데이런 스튜디오는 <em class="h2-em"><span id="qNew">189만 원</span></em>.</h2>
-
-      <div class="seg" id="quoteSeg" role="group" aria-label="패키지 선택">
-        <button type="button" data-p="std" class="is-on" aria-pressed="true"><span class="seg-l">부스 스탠다드 (189만)</span><span class="seg-s">스탠다드 · 189만</span></button>
-        <button type="button" data-p="pro" aria-pressed="false"><span class="seg-l">부스 프로 (249만)</span><span class="seg-s">프로 · 249만</span></button>
-      </div>
+      <h2>기존 제작사 <s class="h1-old"><span class="nw">250만~600만 원 · 20~35일</span></s>,<br class="br-d"><br class="br-m">데이런 스튜디오는 <em class="h2-em">189만 원</em>.</h2>
 
       <div class="versus-panel" aria-live="polite">
         <div class="vs-old">
@@ -569,10 +537,11 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         </div>
         <span class="vs-arrow" aria-hidden="true">→</span>
         <div class="vs-ours">
-          <span class="vs-k" id="qName">데이런 스튜디오 부스 스탠다드</span>
-          <p class="vs-num ours-num"><strong id="qPrice">189</strong><span>만 원</span></p>
-          <span class="save-pill" id="qSave">최대 69% 절감 · 빠른 착수</span>
-          <p class="vs-desc" id="qDesc">90초 본편 1편 · 30초 숏폼 1편(국문 큰 자막) · 국문 QR 브로슈어</p>
+          <span class="vs-k">데이런 스튜디오 부스 스탠다드</span>
+          <p class="vs-num ours-num"><strong>189</strong><span>만 원</span></p>
+          <p class="save-line">최대 69% 절감 · 빠른 착수</p>
+          <p class="vs-desc">90초 본편 1편 · 30초 숏폼 1편(국문 큰 자막) · 국문 QR 브로슈어</p>
+          <p class="vs-more">부스 프로 249만 원 — 영문 자막 · 30초 숏폼 3편 · X배너·포스터 인쇄용 파일 포함</p>
         </div>
       </div>
 
@@ -610,7 +579,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <article class="dcard">
           <div class="dcard-vis vis-video">
             <img src="img/ref-jh-ibk.jpg" alt="배우 진희정 IBK기업은행 카페 편 광고 스틸 — 90초 시연 영상 예시" width="640" height="480">
-            <span class="vis-badge">16:9 · 90초</span>
             <span class="vis-sub">부스에서 가장 먼저 보이는 90초</span>
           </div>
           <div class="dcard-top"><span class="dnum">01</span></div>
@@ -619,7 +587,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         </article>
         <article class="dcard">
           <div class="dcard-vis vis-subs">
-            <span class="vis-badge">국·영문 자막 버전</span>
             <div class="sub-row"><span class="sub-lang">국문</span><span class="sub-line">제품의 핵심을 90초에 담았습니다</span></div>
             <div class="sub-row"><span class="sub-lang">EN</span><span class="sub-line en">The essentials of our product, in 90 seconds.</span></div>
             <span class="sub-note">스탠다드 국문 기본 · 프로 영문 자막 추가</span>
@@ -636,7 +603,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
               <div class="pm-body">
                 <span class="pm-k">제품 소개</span>
                 <span class="pm-t">부스 B-12</span>
-                <span class="pm-btn">견적 문의 →</span>
               </div>
             </div>
             <div class="qr-chip" aria-hidden="true">
@@ -662,8 +628,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
           </div>
           <div class="bm-set">
             <div class="bm-screen">
-              <img src="img/monitor-still.jpg" alt="">
-              <span class="bm-tag"><i aria-hidden="true"></i>부스 모니터 · 90초 시연</span>
+              <img src="img/ref-jh-pulmuwon.jpg" alt="">
               <span class="bm-sub">한눈에 보이는 90초 제품 시연</span>
               <div class="bm-cap"><span>배우 MC 시연 · 큰 자막</span><div class="bm-bar"><i></i></div><span>01:12 / 01:30</span></div>
             </div>
@@ -824,7 +789,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
             <span class="chip">HERA</span>
             <span class="chip">리움·호암미술관</span>
           </div>
-          <a class="prod-link" href="https://th2ndflr.myportfolio.com/work" target="_blank" rel="noopener">포트폴리오 보기 <span class="btn-ar" aria-hidden="true">→</span></a>
+          <a class="prod-link" href="https://th2ndflr.myportfolio.com/work" target="_blank" rel="noopener">포트폴리오 보기 (th2ndflr.myportfolio.com)</a>
         </article>
         <article class="prod">
           <span class="prod-k">촬영 · 편집 02</span>
@@ -864,7 +829,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <article class="plan">
           <div class="plan-head">
             <span class="plan-name">부스 스탠다드</span>
-            <span class="plan-badge">189만</span>
           </div>
           <p class="plan-price"><strong>189</strong><span>만 원</span><em>VAT 별도</em></p>
           <p class="plan-note"><b>배우 MC 1명 · 반나절 촬영</b><span>부스 모니터에 틀 기본 구성</span></p>
@@ -877,7 +841,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <article class="plan plan-feat">
           <div class="plan-head">
             <span class="plan-name">부스 프로</span>
-            <span class="plan-badge">BEST</span>
+            <span class="plan-flag">BEST</span>
           </div>
           <p class="plan-price"><strong>249</strong><span>만 원</span><em>VAT 별도</em></p>
           <p class="plan-note"><b>스탠다드 구성 + 숏폼 3편 + 영문·인쇄용 파일</b><span>해외 바이어 대응까지 한 번에</span></p>
@@ -934,12 +898,9 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
           <button class="btn btn-full" type="submit">빠른 일정 문의하기</button>
           <p class="f-err" hidden>필수 항목을 모두 입력해 주세요.</p>
           <div class="f-result" hidden>
-            <p class="f-result-title">아래 버튼을 누르면 메일 앱으로 연결됩니다. 내용을 복사해 보내셔도 됩니다.</p>
+            <p class="f-result-title">문의 내용이 정리되었습니다. 아래 링크로 메일 앱을 열거나, 복사된 내용을 dayirundayirun@gmail.com 으로 보내 주세요.</p>
             <pre class="f-msg"></pre>
-            <div class="f-actions">
-              <a class="btn btn-line f-mail" href="mailto:dayirundayirun@gmail.com">메일로 보내기</a>
-              <button class="btn btn-line js-copy" type="button">복사</button>
-            </div>
+            <p class="f-actions"><a class="f-mail" href="mailto:dayirundayirun@gmail.com">메일 앱으로 보내기</a></p>
           </div>
         </form>
       </div>
@@ -963,36 +924,6 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 <script>
 (function(){
   "use strict";
-  var $ = function(id){ return document.getElementById(id); };
-
-  /* ---------- 01 live quote ---------- */
-  var QUOTES = {
-    std: { name: '데이런 스튜디오 부스 스탠다드', price: '189', save: '최대 69% 절감 · 빠른 착수', desc: '90초 본편 1편 · 30초 숏폼 1편(국문 큰 자막) · 국문 QR 브로슈어' },
-    pro: { name: '데이런 스튜디오 부스 프로', price: '249', save: '최대 59% 절감 · 숏폼 3편·영문·인쇄 파일', desc: '스탠다드 구성 + 30초 숏폼 3편 + 영문 자막 & QR 영문 페이지 + X배너·포스터 인쇄용 파일' }
-  };
-  var qName = $('qName'), qPrice = $('qPrice'), qSave = $('qSave'), qNew = $('qNew'), qDesc = $('qDesc');
-  var segBtns = document.querySelectorAll('#quoteSeg button');
-  function bump(el){ el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap'); }
-  function setQuote(key){
-    var q = QUOTES[key]; if (!q) return;
-    qName.textContent = q.name;
-    qPrice.textContent = q.price;
-    qSave.textContent = q.save;
-    qNew.textContent = q.price + '만 원';
-    if (qDesc) qDesc.textContent = q.desc;
-    bump(qPrice); bump(qSave); if (qDesc) bump(qDesc);
-  }
-  segBtns.forEach(function(btn){
-    btn.addEventListener('click', function(){
-      segBtns.forEach(function(b){
-        var on = b === btn;
-        b.classList.toggle('is-on', on);
-        b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      setQuote(btn.getAttribute('data-p'));
-    });
-  });
-
   /* ---------- form ---------- */
   var form = document.querySelector('.js-form');
   if (form){
@@ -1036,20 +967,8 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
       form.querySelector('.f-msg').textContent = msg;
       form.querySelector('.f-mail').setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[전시회 부스 영상 제작 일정 문의] ' + data.company) + '&body=' + encodeURIComponent(msg));
       res.hidden = false;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function(){}); } catch(_e){}
       try { res.scrollIntoView({behavior: 'smooth', block: 'nearest'}); } catch(_e){}
-    });
-    form.addEventListener('click', function(e){
-      var cp = e.target.closest('.js-copy');
-      if (!cp) return;
-      var text = form.querySelector('.f-msg').textContent;
-      var done = function(){ cp.textContent = '복사됨'; setTimeout(function(){ cp.textContent = '복사'; }, 1600); };
-      if (navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(done).catch(function(){});
-      } else {
-        var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
-        try { document.execCommand('copy'); done(); } catch(_e){}
-        document.body.removeChild(ta);
-      }
     });
   }
 })();
