@@ -52,6 +52,9 @@ h1{font-size:clamp(29px,5vw,48px);font-weight:800;line-height:1.2;letter-spacing
 .hero-video{margin-top:28px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000}
 .hero-video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .hero-vcap{margin-top:10px;font-size:13.5px;color:var(--muted)}
+.hero-stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.hero-stills img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--tint)}
+@media (max-width:640px){.hero-stills{grid-template-columns:1fr}}
 .hero-meta{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14.5px;color:var(--ink);font-weight:600}
 .hero-meta span{color:var(--muted);font-weight:500;margin-right:6px}
 
@@ -161,6 +164,11 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         </video>
       </figure>
       <p class="hero-vcap">AI 강사형 샘플 · 30초 미리보기</p>
+      <div class="hero-stills">
+        <img src="img/ai-inst-02.jpg" alt="AI 강사 설명과 요약 카드 합성 장면" loading="lazy">
+        <img src="img/ai-inst-03.jpg" alt="AI 강사 핵심 안내 카드 장면" loading="lazy">
+        <img src="img/ai-inst-04.jpg" alt="실제 화면 UI 캡처 및 자막 설명 장면" loading="lazy">
+      </div>
     </div>
   </section>
 
