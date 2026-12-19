@@ -4,24 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>부평 제이타워3차 1층 대로변 무권리 공실 | 미다스공인중개사</title>
-  <meta name="description" content="인천 부평구 청천동 갈산역 도보 8분. 전용 13.18평 지상 1층 대로변 무권리 즉시입주 상가. 보증금 3,000만 / 월세 150만." />
+  <meta name="description" content="인천 부평구 청천동 갈산역 도보 8분. 전용 13.18평 지상 1층 대로변 무권리 즉시입주 상가. 보증금 3,000만 / 월세 150만 / 관리비 10만." />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
       --bg: #ffffff;
-      --surface: #f5f5f3;
-      --ink: #111111;
-      --sub: #595954;
-      --muted: #8a8a84;
-      --line: #e4e4df;
-      --max: 760px;
+      --paper: #fafaf8;
+      --surface: #f3f3ef;
+      --ink: #111110;
+      --sub: #55554f;
+      --muted: #8a8a82;
+      --line: #e4e4de;
+      --max: 880px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       background: var(--bg);
       color: var(--ink);
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.6;
+      line-height: 1.62;
       letter-spacing: -0.015em;
       -webkit-font-smoothing: antialiased;
       word-break: keep-all;
@@ -29,318 +31,696 @@
     }
     a { color: inherit; text-decoration: none; }
     img { display: block; width: 100%; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    button { font: inherit; cursor: pointer; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
-    /* Top sample notice */
+    /* Sample notice bar */
     .sample-bar {
-      background: #111111;
-      color: #f0f0ec;
-      font-size: 12.5px;
+      background: var(--ink);
+      color: #e8e8e2;
+      font-size: 12px;
       text-align: center;
       padding: 9px 16px;
+      letter-spacing: -0.01em;
     }
 
+    /* Clean minimal header */
     header {
-      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
     }
-    .agent-row {
+    .nav-inner {
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .agency {
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 13.5px;
+      color: var(--sub);
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero { padding: 48px 0 36px; }
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sub);
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+      max-width: 720px;
+    }
+
+    /* Prominent agent strip right in hero */
+    .hero-agent {
+      margin-top: 20px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      background: var(--paper);
+      border: 1px solid var(--line);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 12px 20px;
+      flex-wrap: wrap;
     }
-    .agency {
-      font-size: 15px;
+    .ha-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 12px;
+      font-size: 13.5px;
+      color: var(--sub);
+    }
+    .ha-left strong {
+      font-size: 14.5px;
+      color: var(--ink);
       font-weight: 800;
-      letter-spacing: -0.02em;
     }
-    .loc-tag {
-      font-size: 13px;
+    .ha-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .ha-right a.tel {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .ha-right span {
+      color: var(--sub);
+      font-weight: 600;
+    }
+
+    /* 4-number decision strip */
+    .kpi-strip {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+    .kpi {
+      padding: 20px 12px 20px 0;
+    }
+    .kpi + .kpi {
+      padding-left: 16px;
+      border-left: 1px solid var(--line);
+    }
+    .kpi-label {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .kpi-val {
+      font-size: clamp(19px, 2.8vw, 24px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .kpi-note {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--sub);
+    }
+
+    /* 3-photo asymmetric editorial gallery */
+    .gallery {
+      margin-top: 28px;
+      display: grid;
+      gap: 10px;
+    }
+    .gal-main {
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .gal-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .gal-sub {
+      aspect-ratio: 16 / 10;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .gallery img {
+      height: 100%;
+      object-fit: cover;
+    }
+    .gal-cap {
+      margin-top: 10px;
+      font-size: 12.5px;
       color: var(--muted);
     }
 
-    /* Hero */
-    .hero { padding: 32px 0 24px; }
-    .hero h1 {
-      font-size: clamp(24px, 5vw, 34px);
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-top: 1px solid var(--line);
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .sec-title {
+      font-size: clamp(22px, 3vw, 28px);
       font-weight: 800;
-      line-height: 1.28;
       letter-spacing: -0.03em;
+      line-height: 1.25;
       text-wrap: balance;
     }
-    .hero-price {
-      margin-top: 14px;
-      font-size: clamp(22px, 4vw, 28px);
-      font-weight: 800;
-      letter-spacing: -0.03em;
+    .sec-sub {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--sub);
     }
-    .hero-price span {
-      font-size: 14px;
+
+    /* Monthly fixed cost highlight */
+    .cost-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .cost-total-label {
+      font-size: 13.5px;
+      color: var(--sub);
+      font-weight: 600;
+    }
+    .cost-total {
+      margin-top: 6px;
+      font-size: clamp(32px, 5vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+    .cost-total span {
+      font-size: 16px;
       font-weight: 500;
       color: var(--sub);
       margin-left: 6px;
     }
-    .hero-sub {
-      margin-top: 8px;
-      font-size: 14.5px;
+    .cost-desc {
+      margin-top: 10px;
+      font-size: 14px;
       color: var(--sub);
     }
-    .hero-img {
-      margin-top: 22px;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      aspect-ratio: 16 / 10;
-      background: var(--surface);
-    }
-    .hero-img img { height: 100%; object-fit: cover; }
-    .img-cap {
-      margin-top: 8px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    /* Key stats */
-    section {
-      padding: 32px 0;
-      border-top: 1px solid var(--line);
-    }
-    .sec-h {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 16px;
-    }
-    .facts {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      border-top: 1px solid var(--ink);
-    }
-    .fact {
-      padding: 15px 4px;
-      border-bottom: 1px solid var(--line);
-    }
-    .fact-k {
-      font-size: 12.5px;
-      color: var(--muted);
-      margin-bottom: 3px;
-    }
-    .fact-v {
-      font-size: 15.5px;
-      font-weight: 700;
-    }
-
-    /* Highlights */
-    .points {
-      list-style: none;
+    .cost-lines {
+      border-left: 1px solid var(--line);
+      padding-left: 28px;
       display: grid;
       gap: 12px;
       font-size: 15px;
     }
-    .points li {
-      padding: 14px 16px;
-      background: var(--surface);
-      border-radius: 10px;
-      border: 1px solid var(--line);
+    .cost-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
     }
-    .points strong { display: block; margin-bottom: 2px; font-size: 15px; }
-    .points span { color: var(--sub); font-size: 14px; }
+    .cost-row span:first-child { color: var(--sub); }
+    .cost-row strong { font-weight: 700; }
 
-    /* Fit businesses */
-    .fits {
+    /* Clean hairline spec table */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1.5px solid var(--ink);
+    }
+    .spec-table tr {
+      border-bottom: 1px solid var(--line);
+    }
+    .spec-table th, .spec-table td {
+      padding: 16px 8px;
+      font-size: 15px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .spec-table th {
+      width: 28%;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .spec-table td {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Editorial selling points (no box spam) */
+    .point-list {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      gap: 28px;
+      margin-top: 12px;
     }
-    .fit {
-      padding: 14px 12px;
-      text-align: center;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 600;
-      background: var(--bg);
+    .pt-num {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+    .pt h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .pt p {
+      font-size: 14.5px;
+      color: var(--sub);
+      line-height: 1.62;
     }
 
-    /* QR section */
-    .qr-card {
-      padding: 24px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 12px;
+    /* Recommended business inline text */
+    .biz-row {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
       display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 10px 22px;
+    }
+    .biz-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .biz-row span.item {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Print-ready A4 glass poster preview */
+    .poster-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 40px;
       align-items: center;
-      gap: 22px;
     }
-    .qr-img {
-      width: 118px;
-      height: 118px;
-      flex: 0 0 118px;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 8px;
+    .poster {
+      background: #ffffff;
+      border: 1px solid #111110;
+      padding: 28px 24px 24px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.06);
     }
-    .qr-card h3 {
-      font-size: 16.5px;
+    .poster-top {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .poster h3 {
+      font-size: 23px;
       font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.03em;
+    }
+    .poster-price {
+      margin-top: 10px;
+      font-size: 17px;
+      font-weight: 800;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .poster-qr-wrap {
+      margin: 20px auto 14px;
+      width: 156px;
+      height: 156px;
+      padding: 6px;
+      border: 1px solid var(--line);
+    }
+    .poster-hint {
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .poster-foot {
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--sub);
+      font-weight: 600;
+    }
+    .poster-copy h3 {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+    .poster-copy p {
+      font-size: 15px;
+      color: var(--sub);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+    .dl-note {
+      font-size: 13.5px;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Broker section */
+    .broker {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .broker-name {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
       margin-bottom: 6px;
     }
-    .qr-card p {
-      font-size: 14px;
-      color: var(--sub);
-      line-height: 1.55;
-    }
-
-    /* Broker box */
-    .broker {
-      padding: 22px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      font-size: 14px;
+    .broker-meta {
+      font-size: 14.5px;
       color: var(--sub);
       line-height: 1.75;
     }
-    .broker strong {
+    .broker-tel {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+    .broker-tel span {
       display: block;
-      font-size: 16px;
-      color: var(--ink);
-      margin-bottom: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--sub);
+      margin-top: 4px;
     }
 
-    /* Sticky bottom CTA */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* Sticky bottom bar */
     .sticky {
       position: fixed;
       left: 0; right: 0; bottom: 0;
       background: rgba(255,255,255,0.96);
       border-top: 1px solid var(--line);
       padding: 12px 16px;
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(10px);
+      z-index: 30;
     }
     .sticky-inner {
       max-width: var(--max);
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1fr 1fr 1.3fr;
+      gap: 8px;
     }
     .btn {
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 14px 12px;
-      border-radius: 10px;
-      font-size: 15px;
+      height: 48px;
+      border-radius: 9px;
+      font-size: 14.5px;
       font-weight: 700;
-    }
-    .btn.line {
+      border: 1px solid var(--line);
       background: var(--bg);
       color: var(--ink);
-      border: 1px solid var(--ink);
     }
     .btn.dark {
-      background: #111111;
+      background: var(--ink);
       color: #ffffff;
+      border-color: var(--ink);
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(10px);
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 40;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
 
-    footer {
-      padding: 24px 0 12px;
-      font-size: 12.5px;
-      color: var(--muted);
-      line-height: 1.7;
-      border-top: 1px solid var(--line);
-    }
-
-    @media (max-width: 520px) {
-      .fits { grid-template-columns: repeat(2, 1fr); }
-      .qr-card { flex-direction: column; align-items: flex-start; gap: 16px; }
+    @media (max-width: 720px) {
+      .wrap { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 34px 0 28px; }
+      .kpi-strip { grid-template-columns: 1fr 1fr; }
+      .kpi:nth-child(3) { padding-left: 0; border-left: none; border-top: 1px solid var(--line); }
+      .kpi:nth-child(4) { border-top: 1px solid var(--line); }
+      .gal-row { grid-template-columns: 1fr; }
+      section { padding: 48px 0; }
+      .cost-box { grid-template-columns: 1fr; padding: 24px 20px; gap: 20px; }
+      .cost-lines { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 18px; }
+      .point-list { grid-template-columns: 1fr; gap: 24px; }
+      .poster-grid { grid-template-columns: 1fr; gap: 28px; }
+      .poster { max-width: 320px; width: 100%; }
+      .spec-table th { width: 34%; }
+      .sticky-inner { grid-template-columns: 0.9fr 0.9fr 1.2fr; }
     }
   </style>
 </head>
 <body>
-  <div class="sample-bar">공실비서 제작 샘플 시안 · 실제 현장 사진으로 교체해 드립니다</div>
+  <div class="sample-bar">공실비서 제작 샘플 시안 · 실제 제작 시 보유하신 현장 사진과 도면으로 교체합니다</div>
 
   <header>
-    <div class="wrap agent-row">
+    <div class="wrap nav-inner">
       <div class="agency">미다스공인중개사사무소</div>
-      <div class="loc-tag">인천 부평구 청천동</div>
+      <nav class="nav-links">
+        <a href="#cost">월 고정비</a>
+        <a href="#spec">매물 정보</a>
+        <a href="#points">입지 강점</a>
+        <a href="#qr">유리창 QR</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <h1>부평 제이타워3차 지식산업센터<br />1층 대로변 무권리 공실</h1>
-      <div class="hero-price">3,000만 / 150만 원<span>부가세 별도 · 무권리</span></div>
-      <p class="hero-sub">갈산역 도보 8분 · 전용 13.18평 · 지상 1층 (총 15층) · 즉시 입주 가능</p>
-      <div class="hero-img">
-        <img src="../../img/space-hero.jpg" alt="1층 상가 공간 예시 이미지" />
+      <div class="eyebrow">인천 부평구 청천동 · 갈산역 도보 8분 · 즉시 입주</div>
+      <h1>부평 제이타워3차<br />1층 대로변 무권리 상가</h1>
+
+      <div class="hero-agent">
+        <div class="ha-left">
+          <strong>미다스공인중개사사무소</strong>
+          <span>대표 도정창</span>
+          <span>인천 부평구 동수북로 166 정성오피스텔동 201호</span>
+        </div>
+        <div class="ha-right">
+          <a class="tel" href="tel:032-505-0010">032-505-0010</a>
+          <span>직통 <a class="tel" href="tel:010-2077-3333">010-2077-3333</a></span>
+        </div>
       </div>
-      <p class="img-cap">* 위 사진은 레이아웃 확인용 예시 이미지이며, 실제 제작 시 보유하신 현장 사진으로 교체합니다.</p>
+
+      <div class="kpi-strip">
+        <div class="kpi">
+          <div class="kpi-label">보증금</div>
+          <div class="kpi-val">3,000만</div>
+          <div class="kpi-note">조정 협의</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">월세</div>
+          <div class="kpi-val">150만</div>
+          <div class="kpi-note">부가세 별도</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">권리금</div>
+          <div class="kpi-val">0원</div>
+          <div class="kpi-note">무권리 공실</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">전용 면적</div>
+          <div class="kpi-val">13.18평</div>
+          <div class="kpi-note">43.57㎡ · 1층</div>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="gal-main">
+          <img src="ext.jpg" alt="1층 대로변 상가 외관 예시" />
+        </div>
+        <div class="gal-row">
+          <div class="gal-sub">
+            <img src="../../img/space-hero.jpg" alt="1층 상가 내부 정면 예시" />
+          </div>
+          <div class="gal-sub">
+            <img src="sub.jpg" alt="1층 상가 내부 창가 예시" />
+          </div>
+        </div>
+      </div>
+      <p class="gal-cap">* 위 사진 3장은 레이아웃 확인용 예시 이미지이며, 실제 납품 시 촬영 또는 제공해 주신 현장 사진으로 교체합니다.</p>
     </div>
 
-    <section>
-      <h2 class="sec-h">핵심 조건 한눈에 보기</h2>
-      <div class="facts">
-        <div class="fact"><div class="fact-k">보증금 / 월세</div><div class="fact-v">3,000만 / 150만 원</div></div>
-        <div class="fact"><div class="fact-k">권리금</div><div class="fact-v">없음 (무권리)</div></div>
-        <div class="fact"><div class="fact-k">전용 면적</div><div class="fact-v">43.57㎡ (약 13.18평)</div></div>
-        <div class="fact"><div class="fact-k">월 관리비</div><div class="fact-v">10만 원</div></div>
-        <div class="fact"><div class="fact-k">해당층 / 전체층</div><div class="fact-v">지상 1층 / 15층</div></div>
-        <div class="fact"><div class="fact-k">교통 / 입주</div><div class="fact-v">갈산역 도보 8분 · 즉시 입주</div></div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="sec-h">이 매물이 빠른 입점에 유리한 이유</h2>
-      <ul class="points">
-        <li>
-          <strong>1층 대로변 가시성</strong>
-          <span>차량과 보행자 흐름이 이어지는 전면 1층이라 간판 노출과 접근성이 좋습니다.</span>
-        </li>
-        <li>
-          <strong>권리금 0원 · 초기 비용 절감</strong>
-          <span>신축 지식산업센터 내 무권리 공실이라 인테리어·시설 부담 없이 바로 시작할 수 있습니다.</span>
-        </li>
-        <li>
-          <strong>상주 직장인 고정 배후 수요</strong>
-          <span>15층 규모 프라임급 지식산업센터 내부 고정 수요와 역세권 유동인구를 함께 확보합니다.</span>
-        </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2 class="sec-h">추천 업종 (협의)</h2>
-      <div class="fits">
-        <div class="fit">테이크아웃 카페</div>
-        <div class="fit">베이커리 · 디저트</div>
-        <div class="fit">무인매장 · 편의</div>
-        <div class="fit">뷰티 · 네일 · 샵</div>
-        <div class="fit">쇼룸 · 체험 매장</div>
-        <div class="fit">사무소 · 상담센터</div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="sec-h">유리창 부착용 QR 코드 (실제 스캔 가능)</h2>
-      <div class="qr-card">
-        <div class="qr-img">
-          <img src="qr-jtower3.png" alt="부평 제이타워3차 매물 페이지 QR 코드" />
-        </div>
+    <section id="cost">
+      <div class="sec-head">
         <div>
-          <h3>지나가다 찍으면 이 페이지가 바로 열립니다</h3>
-          <p>가게 유리창에 전화번호만 적어 두는 대신 이 QR을 붙여 두면, 지나가는 손님이 사진과 조건을 보고 바로 전화나 문자로 연결됩니다. 만료 없는 정적 파일로 전달드립니다.</p>
+          <h2 class="sec-title">예상 월 고정 지출</h2>
+          <p class="sec-sub">임차인이 가장 먼저 계산하는 월 고정비와 초기 비용을 바로 정리했습니다.</p>
+        </div>
+      </div>
+      <div class="cost-box">
+        <div>
+          <div class="cost-total-label">매월 고정 부담액</div>
+          <div class="cost-total">160만 원<span>부가세 · 공과금 별도</span></div>
+          <p class="cost-desc">권리금이 없는 신축 공실이라 초기 인수 부담 없이 인테리어에만 집중할 수 있습니다.</p>
+        </div>
+        <div class="cost-lines">
+          <div class="cost-row"><span>월세</span><strong>150만 원</strong></div>
+          <div class="cost-row"><span>월 관리비</span><strong>10만 원</strong></div>
+          <div class="cost-row"><span>권리금</span><strong>없음 (0원)</strong></div>
+          <div class="cost-row"><span>보증금</span><strong>3,000만 원</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spec">
+      <h2 class="sec-title" style="margin-bottom: 24px;">상세 매물 정보</h2>
+      <table class="spec-table">
+        <tr><th>건물명</th><td>부평 제이타워3차 지식산업센터</td></tr>
+        <tr><th>소재지</th><td>인천광역시 부평구 청천동 (갈산역 도보 8분)</td></tr>
+        <tr><th>전용 면적</th><td>43.57㎡ (약 13.18평)</td></tr>
+        <tr><th>해당층 / 전체층</th><td>지상 1층 / 총 15층</td></tr>
+        <tr><th>보증금 / 월세</th><td>3,000만 원 / 150만 원 (부가세 별도)</td></tr>
+        <tr><th>관리비</th><td>월 10만 원</td></tr>
+        <tr><th>권리금</th><td>없음 (무권리)</td></tr>
+        <tr><th>입주 시기</th><td>즉시 입주 가능</td></tr>
+        <tr><th>등록 번호</th><td>네모 매물번호 916791</td></tr>
+      </table>
+    </section>
+
+    <section id="points">
+      <h2 class="sec-title">현장 강점과 추천 업종</h2>
+      <p class="sec-sub" style="margin-bottom: 28px;">공동중개 카톡방과 현장 상담에서 바로 설명할 수 있는 핵심 포인트 3가지.</p>
+      <div class="point-list">
+        <div class="pt">
+          <div class="pt-num">01</div>
+          <h3>1층 대로변 정면 노출</h3>
+          <p>차량과 보행자 동선에 바로 맞닿은 전면 호실이라 간판 시인성과 접근성이 높습니다.</p>
+        </div>
+        <div class="pt">
+          <div class="pt-num">02</div>
+          <h3>초기 권리 부담 0원</h3>
+          <p>시설·권리금 인수 없이 무권리로 들어가므로 창업·확장 시 초기 자금 부담을 크게 줄입니다.</p>
+        </div>
+        <div class="pt">
+          <div class="pt-num">03</div>
+          <h3>고정 상주 수요 + 역세권</h3>
+          <p>15층 규모 프라임급 지식산업센터 내부 직장인 수요와 갈산역 인근 유동인구를 동시에 품습니다.</p>
+        </div>
+      </div>
+      <div class="biz-row">
+        <span class="biz-label">추천 업종</span>
+        <span class="item">테이크아웃 카페</span>
+        <span class="item">베이커리 · 디저트</span>
+        <span class="item">무인매장 · 편의</span>
+        <span class="item">뷰티 · 네일</span>
+        <span class="item">쇼룸 · 체험 매장</span>
+        <span class="item">사무소 · 상담센터</span>
+      </div>
+    </section>
+
+    <section id="qr">
+      <div class="poster-grid">
+        <div class="poster">
+          <div class="poster-top">FOR LEASE · 1F RETAIL</div>
+          <h3>부평 제이타워3차<br />1층 무권리 상가</h3>
+          <div class="poster-price">3,000 / 150만 · 13.18평</div>
+          <div class="poster-qr-wrap">
+            <img src="qr-jtower3.png" alt="부평 제이타워3차 매물 페이지 정적 QR 코드" />
+          </div>
+          <div class="poster-hint">카메라로 스캔해 내부 사진 · 조건 확인</div>
+          <div class="poster-foot">
+            <span>미다스공인중개사</span>
+            <span>032-505-0010</span>
+          </div>
+        </div>
+        <div class="poster-copy">
+          <h3>유리창에 그대로 붙이는<br />A4 인쇄용 QR 포스터</h3>
+          <p>
+            전화번호만 적힌 종이 대신 이 시안을 1층 유리창에 붙여 두세요.
+            지나가는 손님이 스마트폰으로 스캔하면 지금 보고 계신 매물 페이지가 바로 열리고,
+            사진과 월 고정비를 확인한 뒤 곧바로 전화나 문자로 연결됩니다.
+          </p>
+          <p>
+            무료 단축 QR처럼 몇 달 뒤 유료 전환으로 막히지 않는 <strong>만료 없는 정적 QR 파일(PNG · SVG)</strong>로 드립니다.
+          </p>
+          <div class="dl-note">지금 화면의 QR을 휴대폰으로 찍어 바로 테스트해 보세요.</div>
         </div>
       </div>
     </section>
 
     <section>
-      <h2 class="sec-h">담당 중개사무소</h2>
       <div class="broker">
-        <strong>미다스공인중개사사무소 (대표 도정창)</strong>
-        인천 부평구 동수북로 166 정성오피스텔동 201호<br />
-        대표번호 032-505-0010 · 직통 010-2077-3333<br />
-        네모 매물 등록번호 916791
+        <div>
+          <div class="broker-name">미다스공인중개사사무소</div>
+          <div class="broker-meta">
+            대표 도정창<br />
+            인천광역시 부평구 동수북로 166 정성오피스텔동 201호<br />
+            네모 매물 등록번호 916791
+          </div>
+        </div>
+        <div class="broker-tel">
+          032-505-0010
+          <span>직통 010-2077-3333</span>
+        </div>
       </div>
     </section>
 
@@ -352,9 +732,30 @@
 
   <div class="sticky">
     <div class="sticky-inner">
-      <a class="btn line" href="sms:010-2077-3333">문자 문의</a>
+      <button class="btn" id="copyBtn" type="button">링크 복사</button>
+      <a class="btn" href="sms:010-2077-3333">문자 문의</a>
       <a class="btn dark" href="tel:032-505-0010">전화 연결</a>
     </div>
   </div>
+  <div class="toast" id="toast">매물 링크가 복사되었습니다</div>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    const toast = document.getElementById('toast');
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href.split('?')[0]);
+      } catch {
+        const input = document.createElement('input');
+        input.value = window.location.href.split('?')[0];
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand('copy');
+        input.remove();
+      }
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2000);
+    });
+  </script>
 </body>
 </html>
