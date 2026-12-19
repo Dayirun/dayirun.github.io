@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데이런 스튜디오 — B2B 매뉴얼·온보딩 영상 제작</title>
+<meta name="description" content="PDF 매뉴얼·FAQ 문서만 주시면 1~2분 안내 영상으로 바꿔 드립니다. 타입 A AI 매뉴얼(촬영 없음) 29만 원~ · 타입 B 인물 출연 매뉴얼(배우 시연) 149만 원~.">
+<meta property="og:title" content="데이런 스튜디오 — B2B 매뉴얼·온보딩 영상 제작">
+<meta property="og:description" content="촬영 없는 AI 매뉴얼(타입 A)과 상업 배우 시연 매뉴얼(타입 B), 제품에 맞게 선택하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dayirun.github.io/manual/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='44' font-family='Pretendard,Arial,sans-serif' font-size='34' font-weight='800' fill='%23FFFFFF' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#FFFFFF;
+  --tint:#F6F6F5;
+  --ink:#111111;
+  --body:#444444;
+  --muted:#6B6B6B;
+  --line:#E6E6E4;
+  --line-strong:#CCCCCC;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --maxw:920px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(100% - 40px,var(--maxw));margin:0 auto}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-size:16px;font-weight:800;letter-spacing:-.03em}
+.brand span{font-weight:500;color:var(--muted);font-size:13px;margin-left:10px;padding-left:10px;border-left:1px solid var(--line)}
+nav{display:flex;gap:22px;font-size:14px;font-weight:500;color:var(--body)}
+nav a:hover{color:var(--ink)}
+@media (max-width:600px){.brand span{display:none}nav{gap:16px;font-size:13.5px}}
+
+/* Sections */
+.hero{padding:clamp(64px,10vw,108px) 0 clamp(48px,7vw,76px);border-bottom:1px solid var(--line)}
+.kicker{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-bottom:16px}
+h1{font-size:clamp(30px,5.2vw,50px);font-weight:800;line-height:1.2;letter-spacing:-.035em;max-width:16em}
+.hero-sub{margin-top:20px;font-size:clamp(16px,1.9vw,18px);color:var(--body);line-height:1.68;max-width:34em}
+.hero-meta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:14.5px;color:var(--ink);font-weight:600}
+.hero-meta span{color:var(--muted);font-weight:500;margin-right:6px}
+
+.sec{padding:clamp(52px,7vw,80px) 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.28}
+.sec-lead{margin-top:10px;font-size:15.5px;color:var(--body);max-width:42em}
+
+/* Process grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media (max-width:720px){.grid-3{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:10px;padding:24px;background:var(--bg)}
+.card-num{font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:10px}
+.card h3{font-size:18px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+.card p{font-size:14.5px;color:var(--body);line-height:1.62}
+
+/* Audience list */
+.list-plain{margin:24px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.list-plain li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px 24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.list-plain strong{font-weight:700;color:var(--ink)}
+.list-plain span{color:var(--body)}
+@media (max-width:640px){.list-plain li{grid-template-columns:1fr;gap:4px}}
+
+/* Pricing */
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+@media (max-width:680px){.grid-2{grid-template-columns:1fr}}
+.price-card{border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--bg);display:flex;flex-direction:column;justify-content:space-between}
+.price-card.primary{border-color:var(--ink);background:var(--tint)}
+.price-name{font-size:15px;font-weight:700;color:var(--body)}
+.price-val{margin-top:8px;font-size:32px;font-weight:800;letter-spacing:-.035em;line-height:1.15}
+.price-unit{font-size:14px;font-weight:500;color:var(--muted);margin-left:6px}
+.price-list{margin:20px 0 0;padding:18px 0 0;border-top:1px solid var(--line);list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14.5px;color:var(--body)}
+.price-note{margin-top:18px;font-size:14.5px;color:var(--body);padding:16px 20px;background:var(--tint);border-radius:10px}
+.price-note strong{color:var(--ink)}
+
+/* Form */
+.form-wrap{margin-top:28px;max-width:580px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:8px;background:#fff;color:var(--ink);font-size:15px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink)}
+.field textarea{min-height:110px;resize:vertical;line-height:1.55}
+.btn-submit{width:100%;height:52px;border:none;border-radius:8px;background:var(--ink);color:#fff;font-size:15.5px;font-weight:700;cursor:pointer;transition:background .15s}
+.btn-submit:hover{background:#2B2B2B}
+.btn-submit:disabled{opacity:.6;cursor:not-allowed}
+.f-err{margin-top:12px;font-size:14px;color:#B42318}
+.f-res{margin-top:16px;padding:18px;border-radius:10px;border:1px solid var(--line);background:var(--tint);font-size:14.5px;line-height:1.6}
+.f-res strong{display:block;margin-bottom:6px;font-size:15.5px}
+.f-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.f-btn{display:inline-flex;align-items:center;height:38px;padding:0 14px;border:1px solid var(--ink);border-radius:6px;font-size:13.5px;font-weight:600;background:#fff;color:var(--ink);cursor:pointer}
+
+/* Footer */
+footer{padding:36px 0 48px;font-size:13px;color:var(--muted);line-height:1.7}
+footer a{text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top-in">
+    <a class="brand" href="#top">데이런 스튜디오<span>매뉴얼·온보딩 영상</span></a>
+    <nav>
+      <a href="#process">제작 방식</a>
+      <a href="#pricing">요금</a>
+      <a href="#apply">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker">B2B 매뉴얼 · 온보딩 · CS 안내 영상</div>
+      <h1>PDF 매뉴얼과 FAQ를, 보기 쉬운 안내 영상으로 바꿉니다.</h1>
+      <p class="hero-sub">화면 위주의 <strong>AI 매뉴얼</strong>과 배우가 직접 조작해 보여 주는 <strong>인물 출연 매뉴얼</strong>, 제품 성격에 맞게 두 가지 타입으로 제작합니다.</p>
+      <div class="hero-meta">
+        <div><span>타입 A</span>AI 매뉴얼 (촬영 없음)</div>
+        <div><span>타입 B</span>인물 출연 (배우 시연)</div>
+        <div><span>개정</span>변경 구간만 교체</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="wrap">
+      <h2>제작 방식</h2>
+      <p class="sec-lead">타입 A는 기존 문서·화면 자료만으로 원격 진행하고, 타입 B는 배우 시연 촬영 1회로 실물 조작 장면을 담습니다.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3>문서·FAQ 구조화</h3>
+          <p>PDF 매뉴얼, 노션, 고객센터 FAQ 텍스트를 받아 고객이 바로 따라 할 수 있는 1~2분 단위로 나눕니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3>화면 편집 또는 배우 시연</h3>
+          <p>타입 A는 캡처·녹화 화면 위에 확대·자막·내레이션을 얹고, 타입 B는 데이런 상업 배우가 직접 제품을 조작해 촬영합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3>개정 구간 부분 교체</h3>
+          <p>UI나 안내 문구가 바뀔 때 전체를 다시 만들지 않고, 변경된 구간만 같은 성우 톤으로 교체해 납품합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2>주로 활용하는 곳</h2>
+      <ul class="list-plain">
+        <li>
+          <strong>키오스크·장비 제조사</strong>
+          <span>단순 설정, 에러 코드, 출장 A/S 전 자가 점검 안내를 카톡으로 보낼 수 있는 1~2분 영상으로 정리합니다.</span>
+        </li>
+        <li>
+          <strong>B2B SaaS·POS·예약 솔루션</strong>
+          <span>신규 가입자 온보딩, 1.0→2.0 업그레이드 동선 안내, 자주 묻는 설정 화면을 짧은 가이드로 제작합니다.</span>
+        </li>
+        <li>
+          <strong>의료·미용·건강 기기</strong>
+          <span>복잡한 버튼 조작법, 모드 설정, 주의사항을 어르신·신규 고객도 따라 하기 쉽게 정리합니다.</span>
+        </li>
+        <li>
+          <strong>소형 프랜차이즈 본사</strong>
+          <span>신규 점주와 아르바이트 교육에 반복해서 쓰는 핵심 운영 매뉴얼을 영상으로 표준화합니다.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="pricing">
+    <div class="wrap">
+      <h2>요금 안내 · 두 가지 타입</h2>
+      <p class="sec-lead">SaaS·소프트웨어처럼 화면 설명이 중심이면 <strong>타입 A</strong>, 키오스크·기기처럼 손 조작과 시연이 필요하면 <strong>타입 B</strong>가 잘 맞습니다.</p>
+      <div class="grid-2">
+        <div class="price-card">
+          <div>
+            <div class="price-name">타입 A · AI 매뉴얼 (촬영 없음)</div>
+            <div class="price-val">29만 원<span class="price-unit">파일럿 1편</span></div>
+            <ul class="price-list">
+              <li>온보딩 패키지 <strong>5편 119만 원</strong></li>
+              <li>문서·캡처 화면 기반 90초~2분 안내 영상</li>
+              <li>자막·확대 표시 + 브랜드 고정 성우 톤 내레이션</li>
+              <li>납기 평균 3영업일 · 원격 진행</li>
+              <li>개정·추가 제작 <strong>편당 19만 원</strong> (변경 구간 교체)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="price-card primary">
+          <div>
+            <div class="price-name">타입 B · 인물 출연 매뉴얼 (촬영 포함)</div>
+            <div class="price-val">149만 원<span class="price-unit">기본 1편</span></div>
+            <ul class="price-list">
+              <li>3편 패키지 <strong>249만 원</strong> (1회 촬영 동선 기준)</li>
+              <li>데이런 상업 배우 1인 직접 조작·시연</li>
+              <li>촬영·편집·자막·내레이션 일괄 제작</li>
+              <li>실물 장비·키오스크·어르신용 안내에 적합</li>
+              <li>자막·문구 수정 반영 (재촬영 제외)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="price-note">
+        <strong>섞어 쓰기도 가능합니다:</strong> 메인 대표 모델 1편은 <strong>타입 B(인물 출연)</strong>로 찍고, 세부 설정·자주 묻는 질문은 <strong>타입 A(AI 매뉴얼)</strong>로 채우시면 비용 부담을 줄일 수 있습니다.
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="apply">
+    <div class="wrap">
+      <h2>구성안 요청 · 문의</h2>
+      <p class="sec-lead">공개된 FAQ·매뉴얼 링크나 항목 1개를 남겨 주시면, 1~2분 영상 구성안으로 쪼개 회신드립니다.</p>
+      <form class="form-wrap" id="manual-form" novalidate>
+        <div class="field">
+          <label for="company">회사명 / 담당자</label>
+          <input id="company" name="company" type="text" placeholder="예: 뷰젬생명공학 / 홍길동" required>
+        </div>
+        <div class="field">
+          <label for="contact">회신받을 이메일</label>
+          <input id="contact" name="contact" type="email" placeholder="예: name@company.co.kr" required>
+        </div>
+        <div class="field">
+          <label for="plan">관심 구성</label>
+          <select id="plan" name="plan">
+            <option value="구성안 먼저 받아보기 (무료)">구성안 먼저 받아보기</option>
+            <option value="타입 A · AI 매뉴얼 파일럿 1편 (29만 원)">타입 A · AI 매뉴얼 파일럿 1편 (29만 원)</option>
+            <option value="타입 A · AI 매뉴얼 5편 패키지 (119만 원)">타입 A · AI 매뉴얼 5편 패키지 (119만 원)</option>
+            <option value="타입 B · 인물 출연 매뉴얼 1편 (149만 원)">타입 B · 인물 출연 매뉴얼 1편 (149만 원)</option>
+            <option value="타입 B · 인물 출연 매뉴얼 3편 (249만 원)">타입 B · 인물 출연 매뉴얼 3편 (249만 원)</option>
+            <option value="타입 A + B 혼합 상담">타입 A + B 혼합 상담</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="detail">매뉴얼·FAQ 링크 또는 설명</label>
+          <textarea id="detail" name="detail" placeholder="예: 홈페이지 사용설명서 URL 또는 영상으로 바꾸고 싶은 항목 1~2개"></textarea>
+        </div>
+        <button class="btn-submit" type="submit">문의 보내기</button>
+        <div class="f-err" hidden></div>
+        <div class="f-res" hidden>
+          <strong class="f-res-title"></strong>
+          <div class="f-res-msg"></div>
+          <div class="f-actions" hidden>
+            <a class="f-btn f-mail" href="mailto:dayirundayirun@gmail.com">메일 앱으로 보내기</a>
+            <button type="button" class="f-btn f-copy">내용 복사</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>데이런 스튜디오 · 대표 이다솜 · 사업자등록번호 329-07-03630</div>
+    <div>인천광역시 남동구 논고개로 17 · <a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('manual-form');
+  var err = form.querySelector('.f-err');
+  var res = form.querySelector('.f-res');
+  var titleEl = form.querySelector('.f-res-title');
+  var msgEl = form.querySelector('.f-res-msg');
+  var actionsEl = form.querySelector('.f-actions');
+  var mailEl = form.querySelector('.f-mail');
+  var copyBtn = form.querySelector('.f-copy');
+  var submitBtn = form.querySelector('.btn-submit');
+  var lastText = '';
+
+  function buildMsg(d){
+    return [
+      '회사명/담당자: ' + d.company,
+      '회신 이메일: ' + d.contact,
+      '관심 구성: ' + d.plan,
+      '매뉴얼·FAQ 내용: ' + (d.detail || '(미입력)')
+    ].join('\n');
+  }
+
+  copyBtn.addEventListener('click', function(){
+    if (!lastText) return;
+    navigator.clipboard.writeText(lastText).then(function(){
+      copyBtn.textContent = '복사됨';
+      setTimeout(function(){ copyBtn.textContent = '내용 복사'; }, 1600);
+    });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var data = {
+      company: form.company.value.trim(),
+      contact: form.contact.value.trim(),
+      plan: form.plan.value,
+      detail: form.detail.value.trim()
+    };
+    if (!data.company){
+      err.textContent = '회사명 또는 담당자명을 입력해 주세요.';
+      err.hidden = false; res.hidden = true; form.company.focus(); return;
+    }
+    if (!data.contact || data.contact.indexOf('@') < 1){
+      err.textContent = '회신받을 이메일 주소를 확인해 주세요.';
+      err.hidden = false; res.hidden = true; form.contact.focus(); return;
+    }
+    err.hidden = true;
+    var msg = buildMsg(data);
+    lastText = msg;
+    submitBtn.disabled = true;
+    submitBtn.textContent = '접수 중...';
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({
+        access_key: '3f823953-1377-4fb3-aa27-577e40168faf',
+        subject: '[매뉴얼·온보딩 영상 제작 문의] ' + data.company,
+        from_name: '데이런 스튜디오 (매뉴얼 문의)',
+        email: data.contact,
+        회사명_담당자: data.company,
+        관심_구성: data.plan,
+        매뉴얼_내용: data.detail || '(미입력)',
+        message: msg
+      })
+    }).then(function(r){ return r.json(); }).then(function(j){
+      if (j && j.success){
+        titleEl.textContent = '문의가 접수되었습니다.';
+        msgEl.textContent = '영업일 기준 1일 이내에 ' + data.contact + '로 회신드리겠습니다.';
+        actionsEl.hidden = true;
+        res.hidden = false;
+        form.reset();
+      } else {
+        throw new Error('send_failed');
+      }
+    }).catch(function(){
+      titleEl.textContent = '잠시 전송이 지연되었습니다.';
+      msgEl.textContent = '아래 버튼으로 메일 앱에서 바로 보내시거나 내용을 복사해 전달해 주세요.';
+      mailEl.href = 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[매뉴얼·온보딩 영상 제작 문의] ' + data.company) + '&body=' + encodeURIComponent(msg);
+      actionsEl.hidden = false;
+      res.hidden = false;
+    }).finally(function(){
+      submitBtn.disabled = false;
+      submitBtn.textContent = '문의 보내기';
+    });
+  });
+})();
+</script>
+</body>
+</html>
