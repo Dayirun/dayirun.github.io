@@ -59,7 +59,7 @@
 
     /* Hero */
     .hero {
-      padding: 76px 0 56px;
+      padding: 74px 0 54px;
     }
     .hero h1 {
       font-size: clamp(38px, 6.4vw, 64px);
@@ -67,7 +67,7 @@
       line-height: 1.12;
     }
     .hero p.lead {
-      margin-top: 18px;
+      margin-top: 16px;
       font-size: clamp(16px, 2vw, 19px);
       color: var(--sub);
       font-weight: 500;
@@ -112,122 +112,19 @@
     }
     .sec-sub {
       margin-top: 8px;
-      font-size: 15px;
+      font-size: 15.5px;
       color: var(--sub);
     }
-
-    /* Proof Data Strip */
-    .proof-grid {
-      margin-top: 28px;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
-    .proof-card {
-      padding: 26px 22px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: var(--surface);
-    }
-    .proof-val {
-      font-size: clamp(28px, 3.2vw, 36px);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.1;
-      color: var(--ink);
-    }
-    .proof-lbl {
-      margin-top: 10px;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-    .proof-cmp {
-      margin-top: 4px;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
     .source-note {
-      margin-top: 14px;
+      margin-top: 12px;
       font-size: 12px;
       color: var(--muted);
       line-height: 1.55;
     }
 
-    /* Visual Bar Compare */
-    .cmp-bars {
-      margin-top: 24px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .bar-box {
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 24px;
-      background: #ffffff;
-    }
-    .bar-box h3 {
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    .bar-row {
-      margin-bottom: 14px;
-    }
-    .bar-row:last-child { margin-bottom: 0; }
-    .bar-top {
-      display: flex;
-      justify-content: space-between;
-      font-size: 13.5px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-    .bar-track {
-      height: 10px;
-      border-radius: 999px;
-      background: var(--surface);
-      overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%;
-      border-radius: 999px;
-      background: #c8c8c2;
-    }
-    .bar-fill.dark {
-      background: #111111;
-    }
-
-    /* Cost Table */
-    .cost-table {
-      width: 100%;
-      margin-top: 24px;
-      border-collapse: collapse;
-      font-size: 14.5px;
-    }
-    .cost-table th, .cost-table td {
-      padding: 15px 14px;
-      border-bottom: 1px solid var(--line);
-      text-align: left;
-    }
-    .cost-table th {
-      font-size: 13px;
-      color: var(--muted);
-      font-weight: 700;
-      background: var(--surface);
-    }
-    .cost-table tr.hl td {
-      font-weight: 700;
-      color: var(--ink);
-      background: #fafaf8;
-    }
-    .cost-table td.num {
-      white-space: nowrap;
-    }
-
     /* 3x2 Sample Grid */
     .sample-grid {
-      margin-top: 28px;
+      margin-top: 26px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
@@ -269,9 +166,55 @@
     .sample-cap strong { font-size: 14.5px; font-weight: 700; }
     .sample-cap span { font-size: 12px; color: var(--muted); }
 
+    /* Before / After visual */
+    .ba-wrap {
+      margin-top: 26px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    /* Actual Deliverables 3-col */
+    .deliv-grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .deliv-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .deliv-img {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .deliv-head {
+      margin-top: 14px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .deliv-desc {
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--sub);
+    }
+    .deliv-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #111111;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
     /* Single Package */
     .pkg-box {
-      margin-top: 28px;
       border: 2px solid #111111;
       border-radius: 16px;
       padding: 36px;
@@ -390,8 +333,7 @@
     .legal { color: var(--sub); margin-bottom: 10px; font-size: 13px; }
 
     @media (max-width: 820px) {
-      .proof-grid { grid-template-columns: repeat(2, 1fr); }
-      .cmp-bars { grid-template-columns: 1fr; }
+      .deliv-grid { grid-template-columns: 1fr; gap: 28px; }
       .pkg-box { grid-template-columns: 1fr; gap: 24px; padding: 28px 22px; }
     }
     @media (max-width: 680px) {
@@ -400,8 +342,6 @@
       .sample-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .pkg-chips { grid-template-columns: 1fr; }
       .pkg-chips li.wide { grid-column: span 1; }
-      .cost-table { font-size: 13px; }
-      .cost-table th, .cost-table td { padding: 11px 8px; }
       .form-wrap { padding: 22px 18px; }
     }
   </style>
@@ -506,88 +446,47 @@
       </div>
     </section>
 
-    <section id="data">
+    <section id="why">
       <div class="wrap">
-        <h2 class="sec-title">빈 사진 vs 가상 완공 연출</h2>
-        <p class="sec-sub">가상 스테이징 적용 시 보고된 해외 실증 지표</p>
+        <h2 class="sec-title">빈 사진 대신, 들어온 뒤를 먼저 보여줍니다</h2>
+        <p class="sec-sub">임차인은 콘크리트 바닥만 보고 상상하지 않습니다.</p>
+        <div class="ba-wrap">
+          <img src="sample-v2/deliverable-before-after.jpg" alt="빈 공실 사진과 공실제로 AI 가상 완공 비교" />
+        </div>
+      </div>
+    </section>
 
-        <div class="proof-grid">
-          <div class="proof-card">
-            <div class="proof-val">+90%</div>
-            <div class="proof-lbl">썸네일 클릭률</div>
-            <div class="proof-cmp">빈 공간 사진 대비</div>
+    <section id="deliverables">
+      <div class="wrap">
+        <h2 class="sec-title">실제로 드리는 결과물</h2>
+        <p class="sec-sub">숏폼 3편과 함께 아래 3가지 자료를 바로 쓸 수 있게 넘겨드립니다.</p>
+
+        <div class="deliv-grid">
+          <div class="deliv-card">
+            <div class="deliv-img">
+              <img src="sample-v2/deliverable-detail-page.jpg" alt="공실제로 전용 상세페이지 시안" />
+            </div>
+            <div class="deliv-head">SEO · CTA 전용 상세페이지</div>
+            <div class="deliv-desc">월 고정비 · 핵심 조건 · 담당자 전화/문자 즉시 연결</div>
+            <a class="deliv-link" href="sample/jtower3/" target="_blank" rel="noopener">실제 예시 페이지 열어 보기 →</a>
           </div>
-          <div class="proof-card">
-            <div class="proof-val">+70%</div>
-            <div class="proof-lbl">페이지 체류 시간</div>
-            <div class="proof-cmp">빈 공간 사진 대비</div>
+
+          <div class="deliv-card">
+            <div class="deliv-img">
+              <img src="sample-v2/deliverable-qr-poster.jpg" alt="공실제로 유리창 A4 정적 QR 포스터 시안" />
+            </div>
+            <div class="deliv-head">유리창 A4 정적 QR 포스터</div>
+            <div class="deliv-desc">만료 없는 정적 QR · 바로 인쇄해 붙이는 원본 파일</div>
           </div>
-          <div class="proof-card">
-            <div class="proof-val">2.8%</div>
-            <div class="proof-lbl">문의 전환율</div>
-            <div class="proof-cmp">빈 공간 1.6% → 2.8%</div>
-          </div>
-          <div class="proof-card">
-            <div class="proof-val">−23일</div>
-            <div class="proof-lbl">평균 소진 기간</div>
-            <div class="proof-cmp">52일 → 29~31일</div>
+
+          <div class="deliv-card">
+            <div class="deliv-img">
+              <img src="sample-v2/deliverable-mail-50.jpg" alt="인근 중개소 50곳 1:1 브리핑 메일 시안" />
+            </div>
+            <div class="deliv-head">인근 중개소 50곳 브리핑 메일</div>
+            <div class="deliv-desc">상세페이지 링크와 숏폼을 담아 1:1 개별 발송</div>
           </div>
         </div>
-
-        <div class="cmp-bars">
-          <div class="bar-box">
-            <h3>문의율 비교</h3>
-            <div class="bar-row">
-              <div class="bar-top"><span>빈 공실 사진</span><span>1.6%</span></div>
-              <div class="bar-track"><div class="bar-fill" style="width: 57%;"></div></div>
-            </div>
-            <div class="bar-row">
-              <div class="bar-top"><span>가상 연출 적용</span><span>2.8%</span></div>
-              <div class="bar-track"><div class="bar-fill dark" style="width: 100%;"></div></div>
-            </div>
-          </div>
-          <div class="bar-box">
-            <h3>평균 계약·판매 기간</h3>
-            <div class="bar-row">
-              <div class="bar-top"><span>빈 공실 사진</span><span>52일</span></div>
-              <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
-            </div>
-            <div class="bar-row">
-              <div class="bar-top"><span>가상 연출 적용</span><span>29일</span></div>
-              <div class="bar-track"><div class="bar-fill dark" style="width: 56%;"></div></div>
-            </div>
-          </div>
-        </div>
-
-        <p class="source-note">
-          출처: InstantInterior AI · 미국공인중개사협회(NAR 2025) 홈스테이징 리포트 (아키스케치·공간미리 인용 기준, 해외 주거·매물 데이터 참고). 국내 상가 공식 통계가 아니며 실제 계약 속도는 입지·임대 조건에 따라 달라집니다.
-        </p>
-
-        <table class="cost-table">
-          <thead>
-            <tr>
-              <th>구분</th>
-              <th>비용</th>
-              <th>납기</th>
-              <th>포함 범위</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>전통 3D 투시도 (20평 미만)</td>
-              <td class="num">40~50만 원</td>
-              <td class="num">10영업일</td>
-              <td>도면(DWG) 필요 · 이미지 위주</td>
-            </tr>
-            <tr class="hl">
-              <td>공실제로 패키지</td>
-              <td class="num">248,000원</td>
-              <td class="num">1~2영업일</td>
-              <td>숏폼 3편 · SEO/CTA 페이지 · QR · 메일 50곳 · 나갈 때까지 수정</td>
-            </tr>
-          </tbody>
-        </table>
-        <p class="source-note">※ 전통 3D 투시도 단가는 국내 상업공간 3D 설계 서비스(오톤도) 공개 단가(2026년 12월 확인, 부가세 별도) 기준.</p>
       </div>
     </section>
 
