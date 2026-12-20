@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>데이런 오디오북 스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원</title>
+<title>데이런스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원</title>
 <meta name="description" content="출판사·1인 출판사 전용 오디오북 제작. 대본 교정, 성우 톤 낭독, 서점 유통 규격(−16 LUFS) 마스터링까지 챕터별 MP3로 납품합니다. 5시간 책 49만 원(성우 녹음 250만 원 대비 80% 절감) · 3권 이상 권당 39만 원 · 계약 시 홍보 릴스 3편 무상. 원고 앞 1~2쪽으로 3분 무료 샘플.">
-<meta property="og:title" content="데이런 오디오북 스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원">
+<meta property="og:title" content="데이런스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원">
 <meta property="og:description" content="5시간 책 49만 원 (성우 녹음 250만 원 대비 80% 절감). 3권 이상 권당 39만 원. 계약 시 홍보 릴스 3편 무상. 원고 앞 1~2쪽으로 3분 무료 샘플.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dayirun.github.io/">
@@ -74,9 +74,10 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 /* ---------- header ---------- */
 .top{position:sticky;top:0;z-index:60;background:rgba(250,250,247,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.brand{display:flex;align-items:baseline;gap:12px;min-width:0}
-.brand b{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1}
-.brand span{font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--muted);padding-left:12px;border-left:1px solid var(--line-strong);white-space:nowrap}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand img{width:30px;height:30px;border-radius:50%;display:block;flex:0 0 auto;object-fit:cover}
+.brand b{font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.brand span{font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--muted);padding-left:10px;margin-left:2px;border-left:1px solid var(--line-strong);white-space:nowrap}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a{font-size:14.5px;font-weight:500;color:var(--ink-2);transition:color .2s;white-space:nowrap}
 .nav a:hover{color:var(--ink)}
@@ -307,8 +308,9 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(250,250,247,.08)}
 .foot{display:flex;justify-content:space-between;align-items:flex-start;gap:18px 24px;flex-wrap:wrap;padding:26px 0 28px}
 .foot-info{min-width:0}
-.foot-brand{font-size:17px;font-weight:800;color:#FAFAF7;letter-spacing:-.03em}
-.foot-brand em{font-style:normal;font-size:11.5px;font-weight:500;color:rgba(250,250,247,.42);letter-spacing:.05em;margin-left:8px}
+.foot-brand{display:inline-flex;align-items:center;gap:9px;font-size:17px;font-weight:800;color:#FAFAF7;letter-spacing:-.03em}
+.foot-brand img{width:24px;height:24px;border-radius:50%;display:block;flex:0 0 auto;object-fit:cover}
+.foot-brand em{font-style:normal;font-size:11.5px;font-weight:500;color:rgba(250,250,247,.42);letter-spacing:.04em;margin-left:2px}
 .foot-biz{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:10px;font-size:12px;line-height:1.75;color:rgba(250,250,247,.5);letter-spacing:0}
 .foot-biz span:not(:last-child)::after{content:"·";margin:0 8px;color:rgba(250,250,247,.24)}
 .foot-biz a{color:rgba(250,250,247,.64);border-bottom:1px solid rgba(250,250,247,.18);padding-bottom:1px}
@@ -321,8 +323,9 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#top" aria-label="데이런 오디오북 스튜디오 홈">
-      <b>데이런</b><span>오디오북 스튜디오</span>
+    <a class="brand" href="#top" aria-label="데이런스튜디오 홈">
+      <img src="img/dayirun-logo.png" alt="데이런스튜디오 로고" width="30" height="30">
+      <b>데이런스튜디오</b><span>오디오북</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a class="nav-plain-hide" href="#quote">견적 비교</a>
@@ -564,7 +567,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
 <footer>
   <div class="wrap foot">
     <div class="foot-info">
-      <span class="foot-brand">데이런<em>오디오북 스튜디오</em></span>
+      <span class="foot-brand"><img src="img/dayirun-logo.png" alt="데이런스튜디오 로고" width="24" height="24">데이런스튜디오<em>오디오북</em></span>
       <p class="foot-biz">
         <span>상호 데이런(DAYIRUN)</span><span>대표 이다솜</span><span>사업자등록번호 329-07-03630</span><span>소재지 인천광역시 남동구 논고개로 17</span><span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></span><span>전자세금계산서 발행</span>
       </p>
@@ -750,7 +753,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         body: JSON.stringify({
           access_key: '3f823953-1377-4fb3-aa27-577e40168faf',
           subject: '[신간 오디오북 3분 샘플 신청] ' + data.title,
-          from_name: '데이런 오디오북 스튜디오',
+          from_name: '데이런스튜디오',
           도서명: data.title,
           연락처: data.contact,
           낭독톤: data.tone,
