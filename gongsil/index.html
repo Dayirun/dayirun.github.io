@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
   <title>공실제로 | 팔릴 때까지 수정해 드리는 공실 홍보 패키지</title>
-  <meta name="description" content="빈 상가·지산·오피스 공실 사진으로 AI 가상 완공 숏폼 3편, 검색 노출되는 전용 상세페이지, 유리창 정적 QR까지. 248,000원 한 번 결제로 팔릴 때까지 페이지 수정·보완을 계속 해드립니다." />
+  <meta name="description" content="빈 상가·지산·오피스 공실 사진으로 AI 가상 완공 숏폼 3편, 검색 노출되는 전용 상세페이지, 그 매물만의 전용 브로셔·카탈로그, 유리창 정적 QR까지. 248,000원 한 번 결제로 팔릴 때까지 페이지 수정·보완을 계속 해드립니다." />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
@@ -387,6 +387,46 @@
       text-underline-offset: 4px;
     }
 
+    .deliv-wide {
+      margin-top: 22px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 30px;
+      background: var(--surface);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+    .deliv-wide h3 {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .deliv-wide p {
+      margin-top: 6px;
+      font-size: 14.5px;
+      color: var(--sub);
+      line-height: 1.55;
+      max-width: 680px;
+    }
+    .deliv-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+    .deliv-tags span {
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
     /* Single Package */
     .pkg-box {
       border: 2px solid var(--ink);
@@ -522,6 +562,8 @@
       .hero-strip { grid-template-columns: 1fr; gap: 14px; }
       section { padding: 50px 0; }
       .pain-grid, .ex-grid, .deliv-grid, .spec-grid { grid-template-columns: 1fr; }
+      .deliv-wide { grid-template-columns: 1fr; padding: 24px 20px; }
+      .deliv-tags { justify-content: flex-start; }
       .reels-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .exposure-box { padding: 26px 20px; }
       .pkg-chips { grid-template-columns: 1fr; }
@@ -549,8 +591,8 @@
         <h1>빈 공간,<br />팔릴 때까지 같이 고칩니다.</h1>
         <p class="lead">
           빈 사진 몇 장 올려두고 기다리는 대신, 손님이 들어온 뒤의 모습을 먼저 보여드립니다.<br />
-          업종별 릴스 3편과 검색에 걸리는 전용 상세페이지, 유리창 정적 QR까지 한 번에 만들고<br />
-          매물이 나갈 때까지 수정과 보완을 계속 이어갑니다.
+          업종별 릴스 3편, 검색에 걸리는 전용 상세페이지, 그 매물만의 브로셔·카탈로그, 유리창 정적 QR까지<br />
+          한 번에 만들고 매물이 나갈 때까지 수정과 보완을 계속 이어갑니다.
         </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#contact">248,000원 신청하기</a>
@@ -767,7 +809,7 @@
     <section id="deliverables">
       <div class="wrap">
         <h2 class="sec-title">실제로 받아 보시는 자료</h2>
-        <p class="sec-sub">릴스 3편과 함께 아래 두 가지 결과물을 바로 쓰실 수 있게 전달드립니다.</p>
+        <p class="sec-sub">릴스 3편과 함께 아래 결과물들을 바로 쓰실 수 있게 전달드립니다.</p>
 
         <div class="deliv-grid">
           <div class="deliv-card">
@@ -785,6 +827,18 @@
             </div>
             <div class="deliv-head">유리창 A4 정적 QR 포스터</div>
             <div class="deliv-desc">만료 없는 정적 QR 코드가 들어간 인쇄용 원본. 출력해서 유리창에 붙이면 끝입니다.</div>
+          </div>
+        </div>
+
+        <div class="deliv-wide">
+          <div>
+            <h3>그 매물만의 전용 브로셔 · 카탈로그 포함</h3>
+            <p>다른 매물과 섞인 전단지가 아니라 딱 이 물건 하나만 담은 전용 브로셔(카탈로그)를 함께 만듭니다. 핵심 조건, 실제 사진과 가상 완공 비교, 추천 업종, 상세페이지 연결 QR, 담당자 연락처까지 정리해 카톡 전송용과 인쇄용으로 바로 쓰실 수 있습니다.</p>
+          </div>
+          <div class="deliv-tags">
+            <span>카톡 전송용 PDF</span>
+            <span>인쇄용 고해상도</span>
+            <span>매물 단독 구성</span>
           </div>
         </div>
       </div>
@@ -813,8 +867,8 @@
               <span>만료 없는 정적 QR 코드 + 바로 인쇄 가능한 원본 파일</span>
             </li>
             <li>
-              <strong>가상 완공 비교 이미지</strong>
-              <span>원본 공실 사진과 연출본 비교 이미지 함께 제공</span>
+              <strong>매물 전용 브로셔 · 카탈로그</strong>
+              <span>딱 그 물건만 담은 PDF/인쇄용 브로셔 + 가상 완공 비교 이미지</span>
             </li>
             <li class="wide">
               <strong>매물이 나갈 때까지 페이지 수정·보완 계속 해드립니다</strong>
