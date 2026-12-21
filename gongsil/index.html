@@ -5,16 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
   <title>공실제로 | 팔릴 때까지 수정해 드리는 공실 홍보 패키지</title>
-  <meta name="description" content="빈 상가·지산·오피스 공실 사진으로 AI 가상 완공 숏폼 3편, 검색 노출되는 전용 상세페이지, 그 매물만의 전용 브로셔·카탈로그, 유리창 정적 QR까지. 248,000원 한 번 결제로 팔릴 때까지 페이지 수정·보완을 계속 해드립니다." />
+  <meta name="description" content="빈 상가·지산·오피스 공실 사진으로 업종별 릴스 3편 제작, 검색 노출되는 전용 상세페이지, 매물 전용 브로셔·카탈로그, 유리창 정적 QR까지. 248,000원, 팔릴 때까지 수정·보완." />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
       --bg: #ffffff;
       --surface: #f5f5f2;
-      --surface-dark: #111111;
       --ink: #111111;
-      --sub: #52524c;
-      --muted: #85857e;
+      --sub: #55554f;
+      --muted: #86867f;
       --line: #e4e4de;
       --max: 1040px;
     }
@@ -24,7 +23,7 @@
       background: var(--bg);
       color: var(--ink);
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.58;
+      line-height: 1.52;
       letter-spacing: -0.02em;
       -webkit-font-smoothing: antialiased;
       word-break: keep-all;
@@ -40,33 +39,20 @@
       background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
-      padding: 16px 0;
+      padding: 15px 0;
     }
     .header-in {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
     }
-    .brand {
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.035em;
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--sub);
-    }
-    .nav a:hover { color: var(--ink); }
-    .nav-cta {
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: -0.035em; }
+    .hdr-cta {
       padding: 9px 16px;
       border-radius: 8px;
       background: var(--ink);
-      color: #ffffff !important;
+      color: #ffffff;
+      font-size: 13.5px;
       font-weight: 700;
     }
 
@@ -77,24 +63,20 @@
     }
 
     /* Hero */
-    .hero {
-      padding: 78px 0 60px;
-    }
+    .hero { padding: 70px 0 48px; }
     .hero h1 {
-      font-size: clamp(36px, 6.2vw, 62px);
+      font-size: clamp(38px, 6.4vw, 62px);
       font-weight: 800;
-      line-height: 1.13;
+      line-height: 1.1;
     }
     .hero p.lead {
-      margin-top: 20px;
-      max-width: 640px;
+      margin-top: 16px;
       font-size: clamp(16.5px, 2vw, 19.5px);
       color: var(--sub);
       font-weight: 500;
-      line-height: 1.55;
     }
     .hero-actions {
-      margin-top: 32px;
+      margin-top: 28px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -104,7 +86,7 @@
       display: inline-block;
       background: var(--ink);
       color: #ffffff;
-      padding: 15px 28px;
+      padding: 14px 28px;
       border-radius: 10px;
       font-size: 15.5px;
       font-weight: 700;
@@ -114,95 +96,39 @@
       border: 1px solid #d2d2cb;
       background: #ffffff;
       color: var(--ink);
-      padding: 15px 24px;
+      padding: 14px 22px;
       border-radius: 10px;
       font-size: 15.5px;
       font-weight: 700;
     }
     .hero-strip {
-      margin-top: 40px;
-      padding-top: 24px;
+      margin-top: 34px;
+      padding-top: 20px;
       border-top: 1px solid var(--line);
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 16px;
     }
-    .strip-item strong {
-      display: block;
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-    }
-    .strip-item span {
-      display: block;
-      margin-top: 3px;
-      font-size: 13.5px;
-      color: var(--sub);
-    }
+    .strip-item strong { display: block; font-size: 17px; font-weight: 800; }
+    .strip-item span { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); }
 
     /* Sections */
-    section {
-      padding: 68px 0;
-      border-top: 1px solid var(--line);
-    }
-    .sec-title {
-      font-size: clamp(25px, 3.2vw, 34px);
-      font-weight: 800;
-      line-height: 1.24;
-    }
-    .sec-sub {
-      margin-top: 10px;
-      max-width: 620px;
-      font-size: 16px;
-      color: var(--sub);
-    }
-    .source-note {
-      margin-top: 14px;
-      font-size: 12.5px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
+    section { padding: 56px 0; border-top: 1px solid var(--line); }
+    .sec-title { font-size: clamp(24px, 3vw, 32px); font-weight: 800; line-height: 1.24; }
+    .sec-sub { margin-top: 6px; font-size: 15px; color: var(--sub); }
+    .source-note { margin-top: 12px; font-size: 12px; color: var(--muted); }
 
-    /* Pain Points */
-    .pain-grid {
-      margin-top: 28px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-    .pain-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 24px;
-    }
-    .pain-q {
-      font-size: 17px;
-      font-weight: 800;
-      line-height: 1.38;
-      letter-spacing: -0.025em;
-    }
-    .pain-a {
-      margin-top: 8px;
-      font-size: 14.5px;
-      color: var(--sub);
-      line-height: 1.55;
-    }
-
-    /* 3x2 Reels Reference Grid */
+    /* 3x2 Reels Grid */
     .reels-grid {
-      margin-top: 30px;
+      margin-top: 26px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      gap: 16px;
     }
-    .reel-card {
-      display: flex;
-      flex-direction: column;
-    }
+    .reel-card { display: flex; flex-direction: column; }
     .reel-frame {
       position: relative;
-      border-radius: 16px;
+      border-radius: 15px;
       overflow: hidden;
       background: #111111;
       border: 1px solid var(--line);
@@ -215,12 +141,8 @@
       object-fit: cover;
       transition: transform 0.35s ease;
     }
-    .reel-card:hover .reel-frame img {
-      transform: scale(1.03);
-    }
-    .reel-frame.pending img {
-      filter: brightness(0.92);
-    }
+    .reel-card:hover .reel-frame img { transform: scale(1.03); }
+    .reel-frame.pending img { filter: brightness(0.93); }
     .reel-top {
       position: absolute;
       top: 12px;
@@ -234,257 +156,123 @@
     .reel-num {
       padding: 4px 9px;
       border-radius: 999px;
-      background: rgba(17, 17, 17, 0.72);
+      background: rgba(17, 17, 17, 0.75);
       color: #ffffff;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.02em;
     }
     .reel-badge {
       padding: 4px 10px;
       border-radius: 999px;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
     }
-    .reel-badge.live {
-      background: #111111;
-      color: #ffffff;
-    }
-    .reel-badge.soon {
-      background: rgba(255, 255, 255, 0.94);
-      color: #111111;
-    }
+    .reel-badge.live { background: #111111; color: #ffffff; }
+    .reel-badge.soon { background: rgba(255, 255, 255, 0.94); color: #111111; }
     .reel-meta {
-      margin-top: 10px;
+      margin-top: 9px;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
     }
-    .reel-meta strong {
-      font-size: 15px;
-      font-weight: 800;
-    }
-    .reel-meta span {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
+    .reel-meta strong { font-size: 14.5px; font-weight: 800; }
+    .reel-meta span { font-size: 12px; color: var(--muted); }
 
     /* Before / After */
     .ba-wrap {
-      margin-top: 26px;
+      margin-top: 22px;
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--line);
       background: var(--surface);
     }
 
-    /* Detail Page Spec + Exposure */
-    .spec-grid {
-      margin-top: 28px;
+    /* Visual Deliverables 3-col */
+    .deliv-grid {
+      margin-top: 26px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      gap: 18px;
     }
-    .spec-card {
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 22px;
-      background: #ffffff;
-    }
-    .spec-card strong {
-      display: block;
-      font-size: 16px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-    }
-    .spec-card p {
-      margin-top: 7px;
-      font-size: 14px;
-      color: var(--sub);
-      line-height: 1.55;
-    }
-
-    .exposure-box {
-      margin-top: 28px;
-      background: var(--surface-dark);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 36px;
-    }
-    .exposure-box h3 {
-      font-size: clamp(22px, 2.6vw, 28px);
-      font-weight: 800;
-      line-height: 1.28;
-    }
-    .exposure-box p.ex-lead {
-      margin-top: 10px;
-      color: #cfcfc8;
-      font-size: 15.5px;
-      max-width: 660px;
-    }
-    .ex-grid {
-      margin-top: 24px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-    .ex-item {
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 20px;
-      background: rgba(255, 255, 255, 0.04);
-    }
-    .ex-item strong {
-      display: block;
-      font-size: 15.5px;
-      font-weight: 800;
-      color: #ffffff;
-    }
-    .ex-item span {
-      display: block;
-      margin-top: 5px;
-      font-size: 13.5px;
-      color: #c8c8c0;
-      line-height: 1.55;
-    }
-
-    /* Actual Deliverables 2-col */
-    .deliv-grid {
-      margin-top: 28px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-    }
-    .deliv-card {
-      display: flex;
-      flex-direction: column;
-    }
+    .deliv-card { display: flex; flex-direction: column; }
     .deliv-img {
       border-radius: 14px;
       overflow: hidden;
       border: 1px solid var(--line);
       background: var(--surface);
     }
-    .deliv-head {
-      margin-top: 14px;
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-    }
-    .deliv-desc {
-      margin-top: 5px;
-      font-size: 14.5px;
-      color: var(--sub);
-    }
+    .deliv-head { margin-top: 12px; font-size: 16.5px; font-weight: 800; }
+    .deliv-desc { margin-top: 3px; font-size: 13.5px; color: var(--sub); }
     .deliv-link {
       display: inline-block;
-      margin-top: 10px;
-      font-size: 14px;
+      margin-top: 8px;
+      font-size: 13.5px;
       font-weight: 700;
-      color: var(--ink);
       text-decoration: underline;
       text-underline-offset: 4px;
     }
 
-    .deliv-wide {
-      margin-top: 22px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 28px 30px;
-      background: var(--surface);
+    /* 4-point benefit strip */
+    .benefit-bar {
+      margin-top: 24px;
       display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 24px;
-      align-items: center;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
     }
-    .deliv-wide h3 {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-    }
-    .deliv-wide p {
-      margin-top: 6px;
-      font-size: 14.5px;
-      color: var(--sub);
-      line-height: 1.55;
-      max-width: 680px;
-    }
-    .deliv-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: flex-end;
-    }
-    .deliv-tags span {
-      padding: 7px 12px;
-      border-radius: 999px;
-      background: #ffffff;
+    .benefit-chip {
+      padding: 16px 14px;
+      border-radius: 12px;
+      background: var(--surface);
       border: 1px solid var(--line);
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink);
-      white-space: nowrap;
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
     }
 
     /* Single Package */
     .pkg-box {
       border: 2px solid var(--ink);
       border-radius: 18px;
-      padding: 40px;
+      padding: 36px;
       background: #ffffff;
       display: grid;
-      grid-template-columns: 300px 1fr;
-      gap: 36px;
+      grid-template-columns: 280px 1fr;
+      gap: 32px;
       align-items: center;
     }
-    .pkg-label { font-size: 14px; font-weight: 700; color: var(--sub); }
+    .pkg-label { font-size: 13.5px; font-weight: 700; color: var(--sub); }
     .pkg-price {
-      margin-top: 6px;
-      font-size: clamp(38px, 4.6vw, 50px);
+      margin-top: 4px;
+      font-size: clamp(36px, 4.4vw, 48px);
       font-weight: 800;
       letter-spacing: -0.04em;
       line-height: 1.08;
     }
-    .pkg-vat {
-      margin-top: 6px;
-      font-size: 13.5px;
-      color: var(--muted);
-    }
+    .pkg-vat { margin-top: 6px; font-size: 13px; color: var(--muted); }
     .pkg-promise {
-      margin-top: 16px;
+      margin-top: 14px;
       display: inline-block;
       background: var(--ink);
       color: #ffffff;
       border-radius: 8px;
-      padding: 8px 14px;
-      font-size: 13.5px;
+      padding: 7px 13px;
+      font-size: 13px;
       font-weight: 700;
     }
     .pkg-chips {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
       list-style: none;
     }
     .pkg-chips li {
-      padding: 18px;
+      padding: 15px 16px;
       border: 1px solid var(--line);
-      border-radius: 12px;
+      border-radius: 11px;
       background: var(--surface);
     }
-    .pkg-chips li strong {
-      display: block;
-      font-size: 15.5px;
-      font-weight: 800;
-    }
-    .pkg-chips li span {
-      display: block;
-      margin-top: 4px;
-      font-size: 13.5px;
-      color: var(--sub);
-      line-height: 1.48;
-    }
+    .pkg-chips li strong { display: block; font-size: 15px; font-weight: 800; }
+    .pkg-chips li span { display: block; margin-top: 2px; font-size: 12.5px; color: var(--sub); }
     .pkg-chips li.wide {
       grid-column: span 2;
       background: var(--ink);
@@ -495,20 +283,15 @@
 
     /* Form */
     .form-wrap {
-      margin-top: 24px;
-      max-width: 620px;
+      margin-top: 22px;
+      max-width: 600px;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 30px;
+      padding: 28px;
     }
     .field { margin-bottom: 14px; }
-    .field label {
-      display: block;
-      font-size: 13.5px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 6px; }
     .field input, .field textarea {
       width: 100%;
       padding: 12px 14px;
@@ -520,10 +303,10 @@
       color: var(--ink);
     }
     .field input:focus, .field textarea:focus { outline: none; border-color: var(--ink); }
-    .field textarea { min-height: 96px; resize: vertical; }
+    .field textarea { min-height: 90px; resize: vertical; }
     .submit-btn {
       width: 100%;
-      padding: 15px 20px;
+      padding: 14px 20px;
       border: none;
       border-radius: 10px;
       background: var(--ink);
@@ -534,38 +317,29 @@
       cursor: pointer;
     }
     .submit-btn:disabled { opacity: 0.6; cursor: wait; }
-    .form-msg {
-      margin-top: 12px;
-      font-size: 14px;
-      font-weight: 600;
-      display: none;
-    }
+    .form-msg { margin-top: 12px; font-size: 14px; font-weight: 600; display: none; }
     .form-msg.ok { display: block; color: var(--ink); }
     .form-msg.err { display: block; color: #b91c1c; }
 
     footer {
       border-top: 1px solid var(--line);
-      padding: 38px 0 54px;
+      padding: 34px 0 48px;
       font-size: 12.5px;
       color: var(--muted);
-      line-height: 1.78;
+      line-height: 1.75;
     }
     .legal { color: var(--sub); margin-bottom: 10px; font-size: 13px; }
 
     @media (max-width: 860px) {
-      .spec-grid { grid-template-columns: repeat(2, 1fr); }
-      .pkg-box { grid-template-columns: 1fr; gap: 26px; padding: 30px 22px; }
+      .deliv-grid { grid-template-columns: 1fr; gap: 26px; }
+      .benefit-bar { grid-template-columns: repeat(2, 1fr); }
+      .pkg-box { grid-template-columns: 1fr; gap: 24px; padding: 28px 22px; }
     }
-    @media (max-width: 700px) {
-      .nav a:not(.nav-cta) { display: none; }
-      .hero { padding: 54px 0 42px; }
-      .hero-strip { grid-template-columns: 1fr; gap: 14px; }
-      section { padding: 50px 0; }
-      .pain-grid, .ex-grid, .deliv-grid, .spec-grid { grid-template-columns: 1fr; }
-      .deliv-wide { grid-template-columns: 1fr; padding: 24px 20px; }
-      .deliv-tags { justify-content: flex-start; }
+    @media (max-width: 680px) {
+      .hero { padding: 48px 0 36px; }
+      .hero-strip { grid-template-columns: 1fr; gap: 12px; }
+      section { padding: 44px 0; }
       .reels-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .exposure-box { padding: 26px 20px; }
       .pkg-chips { grid-template-columns: 1fr; }
       .pkg-chips li.wide { grid-column: span 1; }
       .form-wrap { padding: 22px 18px; }
@@ -576,74 +350,40 @@
   <header>
     <div class="wrap header-in">
       <div class="brand">공실제로</div>
-      <nav class="nav">
-        <a href="#reels">릴스 샘플</a>
-        <a href="#page-spec">상세페이지 구성</a>
-        <a href="#pricing">패키지 가격</a>
-        <a class="nav-cta" href="#contact">신청 문의</a>
-      </nav>
+      <a class="hdr-cta" href="#contact">신청 문의</a>
     </div>
   </header>
 
   <main>
     <div class="hero">
       <div class="wrap">
-        <h1>빈 공간,<br />팔릴 때까지 같이 고칩니다.</h1>
-        <p class="lead">
-          빈 사진 몇 장 올려두고 기다리는 대신, 손님이 들어온 뒤의 모습을 먼저 보여드립니다.<br />
-          업종별 릴스 3편, 검색에 걸리는 전용 상세페이지, 그 매물만의 브로셔·카탈로그, 유리창 정적 QR까지<br />
-          한 번에 만들고 매물이 나갈 때까지 수정과 보완을 계속 이어갑니다.
-        </p>
+        <h1>빈 공간, 팔릴 때까지.</h1>
+        <p class="lead">릴스 3편 제작 · 전용 상세페이지 · 매물 브로셔 · 유리창 QR</p>
         <div class="hero-actions">
           <a class="btn-primary" href="#contact">248,000원 신청하기</a>
-          <a class="btn-secondary" href="#reels">릴스 6개 레퍼런스 보기</a>
+          <a class="btn-secondary" href="#reels">릴스 샘플 보기</a>
         </div>
         <div class="hero-strip">
           <div class="strip-item">
-            <strong>248,000원</strong>
-            <span>한 번 결제, 월 유지비 0원, 중개 수수료 0원</span>
+            <strong>릴스 3편 제작</strong>
+            <span>업종별 9:16 가상 완공 영상</span>
           </div>
           <div class="strip-item">
-            <strong>팔릴 때까지 수정</strong>
-            <span>임대료, 사진, 문구, 연락처 변경 무상 반영</span>
+            <strong>모든 제작물 대표님 번호 연결</strong>
+            <span>릴스·페이지·브로셔·QR 전화 바로 걸림</span>
           </div>
           <div class="strip-item">
-            <strong>모든 제작물 번호 직결</strong>
-            <span>릴스·페이지·브로셔·QR 전부 의뢰인 번호 연결</span>
+            <strong>팔릴 때까지 무상 수정</strong>
+            <span>가격·사진·문구·연락처 계속 반영</span>
           </div>
         </div>
       </div>
     </div>
 
-    <section id="pain">
-      <div class="wrap">
-        <h2 class="sec-title">공실이 길어질수록 지치는 이유, 그대로 풀었습니다</h2>
-        <p class="sec-sub">임대인과 전속 중개 현장에서 가장 많이 막히는 4가지입니다.</p>
-        <div class="pain-grid">
-          <div class="pain-card">
-            <div class="pain-q">비어 있어도 관리비와 이자는 매달 나갑니다</div>
-            <div class="pain-a">한 달만 늦게 빠져도 수백만 원이 사라집니다. 248,000원 정액으로 첫인상부터 바꿔 문의가 들어오게 만듭니다.</div>
-          </div>
-          <div class="pain-card">
-            <div class="pain-q">흐린 공실 사진 한 장으로는 손님이 넘깁니다</div>
-            <div class="pain-a">콘크리트 바닥만 보고 카페나 클리닉을 떠올리긴 어렵습니다. 업종별 가상 완공 릴스로 먼저 시선을 붙잡습니다.</div>
-          </div>
-          <div class="pain-card">
-            <div class="pain-q">“몇 평이에요? 주차 돼요?” 같은 전화만 반복됩니다</div>
-            <div class="pain-a">보증금, 월세, 권리금, 월 고정비, 주차 조건을 한 페이지에 정리해 꼭 궁금한 손님만 전화하게 줄여줍니다.</div>
-          </div>
-          <div class="pain-card">
-            <div class="pain-q">조건이 바뀔 때마다 홍보물을 다시 만들기 아깝습니다</div>
-            <div class="pain-a">가격을 조정하거나 사진을 추가해도 추가 제작비 없이 팔릴 때까지 상세페이지를 계속 수정·보완해 드립니다.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="reels">
       <div class="wrap">
-        <h2 class="sec-title">업종별 릴스 레퍼런스 6선</h2>
-        <p class="sec-sub">실제 매물 구조에 맞춰 이런 9:16 세로 릴스로 제작합니다. 업종에 맞게 3편을 골라 드립니다.</p>
+        <h2 class="sec-title">릴스 3편을 제작해 드립니다</h2>
+        <p class="sec-sub">아래 6개 업종 예시 중 원하시는 느낌으로 3편 만들어 드립니다.</p>
 
         <div class="reels-grid">
           <article class="reel-card">
@@ -662,184 +402,130 @@
             </div>
             <div class="reel-meta">
               <strong>스페셜티 카페</strong>
-              <span>1층 코너 멀티뷰</span>
+              <span>1층 코너</span>
             </div>
           </article>
 
           <article class="reel-card">
             <div class="reel-frame pending">
-              <img src="sample-v2/office.jpg" alt="디자인 오피스 릴스 레퍼런스" />
+              <img src="sample-v2/office.jpg" alt="디자인 오피스 릴스 예시" />
               <div class="reel-top">
                 <span class="reel-num">02</span>
-                <span class="reel-badge soon">릴스 순차 업로드</span>
+                <span class="reel-badge soon">추가 예정</span>
               </div>
             </div>
             <div class="reel-meta">
               <strong>디자인 오피스</strong>
-              <span>지산 · 업무공간</span>
+              <span>지산 · 사무실</span>
             </div>
           </article>
 
           <article class="reel-card">
             <div class="reel-frame pending">
-              <img src="sample-v2/pilates.jpg" alt="필라테스 스튜디오 릴스 레퍼런스" />
+              <img src="sample-v2/pilates.jpg" alt="필라테스 릴스 예시" />
               <div class="reel-top">
                 <span class="reel-num">03</span>
-                <span class="reel-badge soon">릴스 순차 업로드</span>
+                <span class="reel-badge soon">추가 예정</span>
               </div>
             </div>
             <div class="reel-meta">
-              <strong>필라테스 스튜디오</strong>
-              <span>자연광 · 기구 배치</span>
+              <strong>필라테스</strong>
+              <span>자연광</span>
             </div>
           </article>
 
           <article class="reel-card">
             <div class="reel-frame pending">
-              <img src="sample-v2/showroom.jpg" alt="쇼룸 편집샵 릴스 레퍼런스" />
+              <img src="sample-v2/showroom.jpg" alt="쇼룸 편집샵 릴스 예시" />
               <div class="reel-top">
                 <span class="reel-num">04</span>
-                <span class="reel-badge soon">릴스 순차 업로드</span>
+                <span class="reel-badge soon">추가 예정</span>
               </div>
             </div>
             <div class="reel-meta">
               <strong>쇼룸 · 편집샵</strong>
-              <span>전면 통창 연출</span>
+              <span>전면 통창</span>
             </div>
           </article>
 
           <article class="reel-card">
             <div class="reel-frame pending">
-              <img src="sample-v2/clinic.jpg" alt="피부 클리닉 릴스 레퍼런스" />
+              <img src="sample-v2/clinic.jpg" alt="피부 클리닉 릴스 예시" />
               <div class="reel-top">
                 <span class="reel-num">05</span>
-                <span class="reel-badge soon">릴스 순차 업로드</span>
+                <span class="reel-badge soon">추가 예정</span>
               </div>
             </div>
             <div class="reel-meta">
               <strong>피부 · 클리닉</strong>
-              <span>화이트 톤 동선</span>
+              <span>화이트 톤</span>
             </div>
           </article>
 
           <article class="reel-card">
             <div class="reel-frame pending">
-              <img src="sample-v2/bakery.jpg" alt="베이커리 와인바 릴스 레퍼런스" />
+              <img src="sample-v2/bakery.jpg" alt="베이커리 와인바 릴스 예시" />
               <div class="reel-top">
                 <span class="reel-num">06</span>
-                <span class="reel-badge soon">릴스 순차 업로드</span>
+                <span class="reel-badge soon">추가 예정</span>
               </div>
             </div>
             <div class="reel-meta">
               <strong>베이커리 · 와인바</strong>
-              <span>주야간 분위기</span>
+              <span>야간 무드</span>
             </div>
           </article>
         </div>
-        <p class="source-note">※ 모든 레퍼런스 이미지·영상은 실제 공실 구조를 바탕으로 제작한 AI 가상 연출 예시입니다. 02~06번 릴스 영상은 순차 업데이트됩니다.</p>
+        <p class="source-note">※ 모든 샘플은 실제 공실 구조를 바탕으로 만든 AI 가상 연출 예시입니다.</p>
       </div>
     </section>
 
     <section id="why">
       <div class="wrap">
-        <h2 class="sec-title">빈 바닥 대신, 들어온 뒤를 먼저 보여줍니다</h2>
-        <p class="sec-sub">같은 매물 사진도 어떻게 보여 주느냐에 따라 문의 반응이 달라집니다.</p>
+        <h2 class="sec-title">빈 사진 대신, 들어온 뒤를 먼저 보여줍니다</h2>
         <div class="ba-wrap">
-          <img src="sample-v2/deliverable-before-after.jpg" alt="빈 공실 사진과 공실제로 AI 가상 완공 비교" />
-        </div>
-      </div>
-    </section>
-
-    <section id="page-spec">
-      <div class="wrap">
-        <h2 class="sec-title">전용 상세페이지에 이 내용들이 들어갑니다</h2>
-        <p class="sec-sub">링크 하나만 보내면 매물 설명이 끝나도록 처음부터 구조를 잡습니다.</p>
-        <div class="spec-grid">
-          <div class="spec-card">
-            <strong>핵심 조건 한눈 요약</strong>
-            <p>보증금, 월세, 권리금, 전용평수, 예상 월 고정비를 상단에 크게 정리해 스크롤 전에 바로 판단하게 합니다.</p>
-          </div>
-          <div class="spec-card">
-            <strong>실제 사진 + 가상 완공 비교</strong>
-            <p>원본 현장 사진과 업종별 연출 이미지를 나란히 배치해 공간감과 활용 가능성을 바로 보여줍니다.</p>
-          </div>
-          <div class="spec-card">
-            <strong>업종별 활용 제안</strong>
-            <p>카페, 오피스, 필라테스, 클리닉 등 이 평수와 동선에 잘 맞는 업종 시나리오를 함께 적습니다.</p>
-          </div>
-          <div class="spec-card">
-            <strong>자주 묻는 현장 정보</strong>
-            <p>층고, 주차, 냉난방, 엘리베이터, 입지 특징을 미리 적어 반복되는 단순 문의 전화를 줄입니다.</p>
-          </div>
-          <div class="spec-card">
-            <strong>전화·문자 즉시 연결</strong>
-            <p>모바일에서 보다가 궁금하면 화면 하단 버튼 한 번으로 담당자 전화나 문자로 바로 연결됩니다.</p>
-          </div>
-          <div class="spec-card">
-            <strong>팔릴 때까지 지속 보완</strong>
-            <p>임대 조건 조정, 새 사진 추가, 문구 변경, 담당자 교체까지 매물이 나갈 때까지 계속 반영합니다.</p>
-          </div>
-        </div>
-
-        <div class="exposure-box">
-          <h3>예쁘기만 한 페이지는 안 만듭니다.<br />검색에 걸리고, 바로 문의로 이어지게 세팅합니다.</h3>
-          <p class="ex-lead">유료 광고 세팅 없이도 링크 하나가 제대로 작동하도록 아래 4가지를 기본으로 작업해 드립니다.</p>
-          <div class="ex-grid">
-            <div class="ex-item">
-              <strong>네이버·구글 검색 노출 작업</strong>
-              <span>지역명, 건물명, 평수, 추천 업종 단어를 제목과 본문에 꼼꼼히 넣어 검색했을 때 잘 걸리도록 만듭니다.</span>
-            </div>
-            <div class="ex-item">
-              <strong>카톡·문자 보낼 때 미리보기 화면 정리</strong>
-              <span>지인이나 손님에게 주소를 보냈을 때 깨진 링크 대신 대표 사진과 매물 핵심 조건이 깔끔하게 뜨게 만듭니다.</span>
-            </div>
-            <div class="ex-item">
-              <strong>모든 제작물에 대표님 번호 바로 연결</strong>
-              <span>릴스, 상세페이지, 브로셔·카탈로그, 유리창 QR 어디서 보든 의뢰하신 대표님(중개사·임대인) 번호로 바로 전화·문자가 걸리도록 넣어드립니다.</span>
-            </div>
-            <div class="ex-item">
-              <strong>만료 없는 유리창 정적 QR 연결</strong>
-              <span>기간이 지나 끊기는 QR이 아니라 매물이 나갈 때까지 계속 열리는 정적 QR 포스터로 현장 유입을 받습니다.</span>
-            </div>
-          </div>
+          <img src="sample-v2/deliverable-before-after.jpg" alt="빈 공실 사진과 AI 가상 완공 비교" />
         </div>
       </div>
     </section>
 
     <section id="deliverables">
       <div class="wrap">
-        <h2 class="sec-title">실제로 받아 보시는 자료</h2>
-        <p class="sec-sub">릴스 3편과 함께 아래 결과물들을 바로 쓰실 수 있게 전달드립니다.</p>
+        <h2 class="sec-title">실제로 받아 보시는 결과물</h2>
+        <p class="sec-sub">릴스 3편과 함께 아래 3가지를 바로 쓰실 수 있게 드립니다.</p>
 
         <div class="deliv-grid">
           <div class="deliv-card">
             <div class="deliv-img">
-              <img src="sample-v2/deliverable-detail-page.jpg" alt="공실제로 전용 상세페이지 시안" />
+              <img src="sample-v2/deliverable-detail-page.jpg" alt="전용 상세페이지 실제 시안" />
             </div>
-            <div class="deliv-head">검색 노출 · 전화 연결 전용 상세페이지</div>
-            <div class="deliv-desc">핵심 조건, 실제 사진, 가상 완공, 담당자 전화/문자 즉시 연결까지 한 주소에 담습니다.</div>
-            <a class="deliv-link" href="sample/jtower3/" target="_blank" rel="noopener">실제 예시 페이지 열어 보기 →</a>
+            <div class="deliv-head">전용 상세페이지</div>
+            <div class="deliv-desc">핵심 조건 · 사진 · 대표님 번호 바로 연결</div>
+            <a class="deliv-link" href="sample/jtower3/" target="_blank" rel="noopener">실제 예시 열어 보기 →</a>
           </div>
 
           <div class="deliv-card">
             <div class="deliv-img">
-              <img src="sample-v2/deliverable-qr-poster.jpg" alt="공실제로 유리창 A4 정적 QR 포스터 시안" />
+              <img src="sample-v2/deliverable-brochure.jpg" alt="매물 전용 브로셔 카탈로그 실제 시안" />
+            </div>
+            <div class="deliv-head">매물 전용 브로셔 · 카탈로그</div>
+            <div class="deliv-desc">딱 이 물건만 담은 PDF · 인쇄용 원본</div>
+          </div>
+
+          <div class="deliv-card">
+            <div class="deliv-img">
+              <img src="sample-v2/deliverable-qr-poster.jpg" alt="유리창 A4 정적 QR 포스터 실제 시안" />
             </div>
             <div class="deliv-head">유리창 A4 정적 QR 포스터</div>
-            <div class="deliv-desc">만료 없는 정적 QR 코드가 들어간 인쇄용 원본. 출력해서 유리창에 붙이면 끝입니다.</div>
+            <div class="deliv-desc">만료 없는 QR · 바로 인쇄해 부착</div>
           </div>
         </div>
 
-        <div class="deliv-wide">
-          <div>
-            <h3>그 매물만의 전용 브로셔 · 카탈로그 포함</h3>
-            <p>다른 매물과 섞인 전단지가 아니라 딱 이 물건 하나만 담은 전용 브로셔(카탈로그)를 함께 만듭니다. 핵심 조건, 실제 사진과 가상 완공 비교, 추천 업종, 상세페이지 연결 QR, 대표님 본인 번호로 바로 전화·문자 되는 버튼까지 정리해 카톡 전송용과 인쇄용으로 바로 쓰실 수 있습니다.</p>
-          </div>
-          <div class="deliv-tags">
-            <span>카톡 전송용 PDF</span>
-            <span>인쇄용 고해상도</span>
-            <span>매물 단독 구성</span>
-          </div>
+        <div class="benefit-bar">
+          <div class="benefit-chip">네이버·구글 검색 노출</div>
+          <div class="benefit-chip">카톡·문자 링크 미리보기</div>
+          <div class="benefit-chip">대표님 번호 바로 연결</div>
+          <div class="benefit-chip">팔릴 때까지 무상 수정</div>
         </div>
       </div>
     </section>
@@ -850,29 +536,29 @@
           <div>
             <div class="pkg-label">공실제로 단일 패키지</div>
             <div class="pkg-price">248,000원</div>
-            <div class="pkg-vat">한 번 결제 · 월 유지비 0원 · 수수료 0원</div>
-            <div class="pkg-promise">팔릴 때까지 수정·보완 무상</div>
+            <div class="pkg-vat">월 유지비 0원 · 수수료 0원</div>
+            <div class="pkg-promise">팔릴 때까지 수정·보완</div>
           </div>
           <ul class="pkg-chips">
             <li>
               <strong>릴스 숏폼 3편 제작</strong>
-              <span>업종별 9:16 가상 완공 영상 (인스타·유튜브·당근 업로드용)</span>
+              <span>업종별 9:16 가상 완공 영상</span>
             </li>
             <li>
-              <strong>검색 노출 · 전화 연결 상세페이지</strong>
-              <span>네이버·구글 검색 노출, 카톡 미리보기, 대표님 번호 전화·문자 버튼 기본 적용</span>
-            </li>
-            <li>
-              <strong>유리창 A4 정적 QR 포스터</strong>
-              <span>만료 없는 정적 QR 코드 + 바로 인쇄 가능한 원본 파일</span>
+              <strong>전용 상세페이지</strong>
+              <span>검색 노출 · 카톡 미리보기 포함</span>
             </li>
             <li>
               <strong>매물 전용 브로셔 · 카탈로그</strong>
-              <span>딱 그 물건만 담은 PDF/인쇄용 브로셔 + 가상 완공 비교 이미지</span>
+              <span>카톡 전송용 PDF · 인쇄용 원본</span>
+            </li>
+            <li>
+              <strong>유리창 A4 정적 QR 포스터</strong>
+              <span>만료 없는 인쇄용 QR 코드</span>
             </li>
             <li class="wide">
-              <strong>모든 제작물에 대표님 번호 바로 연결 + 팔릴 때까지 무상 수정</strong>
-              <span>릴스·상세페이지·브로셔·QR 전부 대표님 본인 번호로 바로 전화·문자가 가도록 넣고, 보증금·월세 조정, 신규 사진 추가, 문구·연락처 변경까지 매물이 나갈 때까지 추가 비용 없이 반영합니다.</span>
+              <strong>모든 제작물에 대표님 번호 연결 + 팔릴 때까지 무상 수정</strong>
+              <span>가격·사진·문구·연락처 변경까지 매물이 나갈 때까지 반영합니다.</span>
             </li>
           </ul>
         </div>
@@ -882,7 +568,6 @@
     <section id="contact">
       <div class="wrap">
         <h2 class="sec-title">신청 문의</h2>
-        <p class="sec-sub">매물 위치와 평수만 남겨 주시면 어떤 업종 구성으로 가면 좋을지 먼저 정리해 회신드립니다.</p>
         <div class="form-wrap">
           <form id="gongsilForm" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="3f823953-1377-4fb3-aa27-577e40168faf" />
