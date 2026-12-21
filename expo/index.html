@@ -87,18 +87,20 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* ---------- hero ---------- */
 .hero{padding:clamp(24px,2.8vw,40px) 0 clamp(26px,2.8vw,42px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,7.6fr) minmax(0,4.4fr);gap:clamp(26px,3.6vw,56px);align-items:start;margin-top:clamp(16px,1.8vw,24px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5.2fr) minmax(0,6.8fr);gap:clamp(26px,3.6vw,56px);align-items:start;margin-top:clamp(16px,1.8vw,24px)}
 .hero-grid>*{min-width:0}
 h1{margin:0;font-size:clamp(29px,4.3vw,56px);font-weight:800;line-height:1.14;letter-spacing:-.045em}
 .h-soft{display:block;color:#858585;font-weight:500;letter-spacing:-.04em}
 .h-strong{display:block;color:var(--ink);font-weight:800}
 .hero-lead{font-size:17.5px;line-height:1.75;color:var(--body);max-width:60ch}
 .hero-lead b{color:var(--ink);font-weight:700}
-.hero-fig img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.hero-fig img,.hero-fig video{width:100%;height:auto;display:block;border-radius:var(--r)}
+.hero-fig img{aspect-ratio:4/3;object-fit:cover}
+.hero-fig video{aspect-ratio:16/9;background:#111;border:1px solid var(--line)}
 figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
 @media (max-width:860px){
   .hero-grid{grid-template-columns:1fr;gap:24px;align-items:start}
-  .hero-fig{max-width:560px}
+  .hero-fig{max-width:100%}
 }
 @media (max-width:720px){
   .d-only{display:none}
@@ -306,8 +308,10 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
         </div>
 
         <figure class="hero-fig">
-          <img src="img/ref-jh-pulmuwon.jpg" alt="배우 진희정이 풀무원 노니앤클리어 광고에서 제품을 시연하는 장면" width="640" height="480">
-          <figcaption>배우 진희정, 풀무원 노니앤클리어 광고 스틸</figcaption>
+          <video controls playsinline preload="metadata" poster="video/dayirun-showreel-90s-poster.jpg" aria-label="데이런 스튜디오 감독·배우 소개 및 광고 레퍼런스 90초 영상">
+            <source src="video/dayirun-showreel-90s.mp4" type="video/mp4">
+          </video>
+          <figcaption>데이런 스튜디오 소개 영상 · 1분 30초, 16:9</figcaption>
         </figure>
       </div>
     </div>
