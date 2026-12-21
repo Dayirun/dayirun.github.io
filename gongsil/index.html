@@ -46,7 +46,39 @@
       align-items: center;
       justify-content: space-between;
     }
-    .brand { font-size: 18px; font-weight: 800; letter-spacing: -0.035em; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+    }
+    .brand-logo {
+      height: 26px;
+      width: auto;
+      display: block;
+    }
+    .brand-sep {
+      width: 1px;
+      height: 16px;
+      background: #d2d2cb;
+      display: inline-block;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .footer-brand img {
+      height: 22px;
+      width: auto;
+      display: block;
+    }
     .hdr-cta {
       padding: 9px 16px;
       border-radius: 8px;
@@ -483,7 +515,11 @@
 <body>
   <header>
     <div class="wrap header-in">
-      <div class="brand">공실제로</div>
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span>공실제로</span>
+      </a>
       <a class="hdr-cta" href="#contact">신청 문의</a>
     </div>
   </header>
@@ -806,6 +842,11 @@
 
   <footer>
     <div class="wrap">
+      <div class="footer-brand">
+        <img src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span>공실제로</span>
+      </div>
       <p class="legal">
         홍보 콘텐츠 제작 대행 서비스이며, 공인중개사법상 중개·알선 행위 및 거래 성사 수수료는 받지 않습니다. AI 가상 연출 결과물에는 관련 기준에 따라 가상 연출 사실을 표시합니다.
       </p>
