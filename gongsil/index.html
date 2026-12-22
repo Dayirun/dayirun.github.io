@@ -1,334 +1,865 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="referrer" content="no-referrer" />
-<title>공실제로 — 이 공실, 나갈 때까지. | 데이런</title>
-<meta name="description" content="248,000원 단일 패키지. 가상 완공 사진·릴스 3편·물건 카탈로그 제작·브랜드 본사 메일 50통 대행 발송까지. 데이런 메일로 대신 보내드립니다." />
-<link rel="preconnect" href="https://cdn.jsdelivr.net" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<style>
-  :root{
-    --bg:#ffffff;
-    --soft:#f5f5f2;
-    --ink:#111111;
-    --sub:#52524e;
-    --muted:#787873;
-    --line:#e5e5e0;
-    --accent:#1b5e43;
-    --accent-soft:#e8f2ed;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-    line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-    word-break:keep-all;
-  }
-  img{display:block;max-width:100%}
-  a{color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>공실제로 | 팔릴 때까지 수정해 드리는 공실 홍보 패키지</title>
+  <meta name="description" content="빈 상가·지산·오피스 공실 사진으로 업종별 릴스 3편 제작, 검색 노출되는 전용 상세페이지, 매물 전용 브로셔·카탈로그, 유리창 정적 QR까지. 248,000원, 팔릴 때까지 수정·보완." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f5f2;
+      --ink: #111111;
+      --sub: #55554f;
+      --muted: #86867f;
+      --line: #e4e4de;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.52;
+      letter-spacing: -0.02em;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; width: 100%; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
-  /* header */
-  header{
-    position:sticky;top:0;z-index:30;
-    background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-in{
-    max-width:1040px;margin:0 auto;padding:14px 22px;
-    display:flex;align-items:center;justify-content:space-between;gap:16px;
-  }
-  .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:16px;font-weight:800;letter-spacing:-.02em}
-  .brand img{height:22px;width:auto}
-  .brand-sep{width:1px;height:14px;background:#ccc;display:inline-block}
-  nav{display:flex;align-items:center;gap:18px}
-  nav a{text-decoration:none;font-size:14.5px;font-weight:600;color:var(--sub)}
-  nav a:hover{color:var(--ink)}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      padding: 15px 0;
+    }
+    .header-in {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+    }
+    .brand-logo {
+      height: 26px;
+      width: auto;
+      display: block;
+    }
+    .brand-sep {
+      width: 1px;
+      height: 16px;
+      background: #d2d2cb;
+      display: inline-block;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .footer-brand img {
+      height: 22px;
+      width: auto;
+      display: block;
+    }
+    .hdr-cta {
+      padding: 9px 16px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
 
-  /* hero */
-  .hero{padding:64px 0 56px;background:var(--soft);border-bottom:1px solid var(--line)}
-  .hero-badge{
-    display:inline-block;padding:5px 12px;border-radius:999px;
-    background:#111;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.02em;
-    margin-bottom:18px;
-  }
-  .hero h1{
-    margin:0 0 16px;font-size:clamp(34px,5.2vw,56px);font-weight:800;
-    letter-spacing:-.035em;line-height:1.15;
-  }
-  .hero-lead{
-    margin:0 0 28px;max-width:660px;font-size:clamp(16px,2vw,19px);
-    color:var(--sub);line-height:1.65;
-  }
-  .hero-price-row{
-    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:26px;
-  }
-  .hero-price{font-size:34px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-  .hero-price-sub{font-size:14.5px;color:var(--sub);font-weight:600}
-  .hero-cta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  .btn-main{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    padding:15px 26px;border-radius:10px;background:#111;color:#fff;
-    text-decoration:none;font-size:15.5px;font-weight:700;
-  }
-  .btn-sub{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    padding:15px 24px;border-radius:10px;background:#fff;color:#111;
-    border:1px solid #d4d4ce;text-decoration:none;font-size:15.5px;font-weight:700;
-  }
-  .btn-kakao{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    padding:15px 26px;border-radius:10px;background:#FEE500;color:#191600;
-    text-decoration:none;font-size:15.5px;font-weight:800;
-  }
-  .btn-kakao svg{width:19px;height:19px;flex:none}
+    h1, h2, h3 {
+      text-wrap: balance;
+      word-break: keep-all;
+      letter-spacing: -0.035em;
+    }
 
-  /* section */
-  .sec{padding:64px 0;border-bottom:1px solid var(--line)}
-  .sec.alt{background:var(--soft)}
-  .sec-k{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
-  .sec-title{margin:0 0 12px;font-size:clamp(25px,3.4vw,36px);font-weight:800;letter-spacing:-.028em;line-height:1.25}
-  .sec-lead{margin:0 0 32px;max-width:680px;font-size:16px;color:var(--sub)}
+    /* Hero */
+    .hero { padding: 70px 0 48px; }
+    .hero h1 {
+      font-size: clamp(38px, 6.4vw, 62px);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .hero p.lead {
+      margin-top: 16px;
+      font-size: clamp(16.5px, 2vw, 19.5px);
+      color: var(--sub);
+      font-weight: 500;
+    }
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid #d2d2cb;
+      background: #ffffff;
+      color: var(--ink);
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+    .hero-strip {
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .strip-item strong { display: block; font-size: 17px; font-weight: 800; }
+    .strip-item span { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); }
 
-  /* deliverables grid */
-  .pack-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .pack-card{
-    background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 24px 22px;
-  }
-  .pack-card.highlight{border-color:#111;background:#111;color:#fff;grid-column:1 / -1}
-  .pack-tag{
-    display:inline-block;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:800;
-    background:var(--accent-soft);color:var(--accent);margin-bottom:10px;
-  }
-  .pack-card.highlight .pack-tag{background:rgba(126,224,179,.16);color:#7ee0b3}
-  .pack-card h3{margin:0 0 8px;font-size:20px;font-weight:800;letter-spacing:-.02em}
-  .pack-card p{margin:0;font-size:15px;color:var(--sub);line-height:1.65}
-  .pack-card.highlight p{color:rgba(255,255,255,.82)}
-  .safe-note{
-    margin-top:14px;padding:12px 14px;border-radius:10px;
-    background:rgba(255,255,255,.08);font-size:14px;color:#f3f3ef;line-height:1.55;
-  }
+    /* Sections */
+    section { padding: 56px 0; border-top: 1px solid var(--line); }
+    .sec-title { font-size: clamp(24px, 3vw, 32px); font-weight: 800; line-height: 1.24; }
+    .sec-sub { margin-top: 6px; font-size: 15px; color: var(--sub); }
+    .source-note { margin-top: 12px; font-size: 12px; color: var(--muted); }
 
-  /* catalog preview */
-  .cat-preview-box{
-    background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
-  }
-  .cat-img-row{
-    display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:2px;background:var(--line);
-  }
-  .cat-img-row img{width:100%;height:260px;object-fit:cover;display:block}
-  .cat-meta{
-    padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
-  }
-  .cat-meta h3{margin:0 0 6px;font-size:21px;font-weight:800}
-  .cat-meta p{margin:0;font-size:15px;color:var(--sub)}
+    /* 3x2 Reels Grid */
+    .reels-grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .reel-card { display: flex; flex-direction: column; }
+    .reel-frame {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #111111;
+      border: 1px solid var(--line);
+      aspect-ratio: 9 / 16;
+    }
+    .reel-frame video,
+    .reel-frame img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .reel-card:hover .reel-frame img { transform: scale(1.03); }
+    .reel-frame.pending img { filter: brightness(0.93); }
+    .reel-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+    .reel-num {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(17, 17, 17, 0.75);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .reel-badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .reel-badge.live { background: #111111; color: #ffffff; }
+    .reel-badge.soon { background: rgba(255, 255, 255, 0.94); color: #111111; }
+    .reel-meta {
+      margin-top: 9px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .reel-meta strong { font-size: 14.5px; font-weight: 800; }
+    .reel-meta span { font-size: 12px; color: var(--muted); }
 
-  /* special video (TEXT ONLY - NO ACTOR PHOTOS OR REFERENCES) */
-  .special-box{
-    border:1.5px solid #111;border-radius:16px;padding:34px 32px;background:#fff;
-    display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;
-  }
-  .special-copy{max-width:650px}
-  .special-badge{
-    display:inline-block;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:800;
-    background:#f0f0ec;color:#111;border:1px solid #d4d4ce;margin-bottom:14px;
-  }
-  .special-box h2{margin:0 0 12px;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.025em;line-height:1.3}
-  .special-box p{margin:0 0 12px;font-size:16px;color:var(--sub);line-height:1.7}
-  .special-points{
-    margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;
-  }
-  .special-points li{
-    padding:6px 12px;border-radius:8px;background:var(--soft);border:1px solid var(--line);
-    font-size:13.5px;font-weight:700;color:#222;
-  }
+    /* Before / After */
+    .ba-wrap {
+      margin-top: 22px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
 
-  /* contact */
-  .contact-card{
-    background:var(--soft);border:1px solid var(--line);border-radius:16px;
-    padding:36px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
-  }
-  .contact-card h2{margin:0 0 8px;font-size:28px;font-weight:800;letter-spacing:-.025em}
-  .contact-card p{margin:0;font-size:16px;color:var(--sub)}
+    /* Sequential Detail-Page Showcase */
+    .flow-wrap {
+      margin-top: 26px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .flow-head {
+      padding: 18px 26px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .flow-head span { color: var(--sub); font-weight: 500; font-size: 13px; }
+    .flow-step {
+      padding: 34px 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .flow-step:last-child { border-bottom: none; }
+    .step-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .step-title {
+      font-size: clamp(19px, 2.2vw, 24px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+    .step-desc {
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--sub);
+    }
+    .flow-reels3 {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .flow-info-grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .flow-stat {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface);
+      padding: 18px 16px;
+      text-align: center;
+    }
+    .flow-stat span { display: block; font-size: 12.5px; color: var(--sub); }
+    .flow-stat strong { display: block; margin-top: 4px; font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+    .flow-cost-bar {
+      margin-top: 12px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #111111;
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .flow-cost-bar span { color: #d4d4cc; font-weight: 500; font-size: 13.5px; }
+    .flow-photos2 {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .flow-photos2 img {
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .flow-brochure-img {
+      margin-top: 18px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .flow-qr-row {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .flow-qr-row .deliv-img { max-width: 320px; }
+    .flow-call-bar {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+    .flow-btn {
+      padding: 16px 18px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 15.5px;
+      font-weight: 800;
+      border: 1px solid var(--ink);
+      background: #ffffff;
+      color: var(--ink);
+    }
+    .flow-btn.dark { background: var(--ink); color: #ffffff; }
 
-  /* footer */
-  footer{padding:36px 0 44px;background:#fff;font-size:13px;color:var(--muted);line-height:1.75}
-  .footer-brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:#111;margin-bottom:10px}
-  .footer-brand img{height:20px;width:auto}
-  .legal{max-width:740px;margin:0 0 10px;font-size:12.5px;color:var(--sub)}
+    /* Visual Deliverables 3-col */
+    .deliv-grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .deliv-card { display: flex; flex-direction: column; }
+    .deliv-img {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .deliv-head { margin-top: 12px; font-size: 16.5px; font-weight: 800; }
+    .deliv-desc { margin-top: 3px; font-size: 13.5px; color: var(--sub); }
+    .deliv-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
 
-  @media (max-width:780px){
-    nav a{font-size:13px}
-    nav{gap:12px}
-    .hero{padding:44px 0 40px}
-    .sec{padding:44px 0}
-    .pack-grid{grid-template-columns:1fr}
-    .cat-img-row{grid-template-columns:1fr}
-    .cat-img-row img{height:200px}
-    .cat-meta{padding:20px 18px}
-    .special-box,.contact-card{padding:24px 20px}
-  }
-</style>
+    /* 4-point benefit strip */
+    .benefit-bar {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .benefit-chip {
+      padding: 16px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    /* Single Package */
+    .pkg-box {
+      border: 2px solid var(--ink);
+      border-radius: 18px;
+      padding: 36px;
+      background: #ffffff;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .pkg-label { font-size: 13.5px; font-weight: 700; color: var(--sub); }
+    .pkg-price {
+      margin-top: 4px;
+      font-size: clamp(36px, 4.4vw, 48px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+    }
+    .pkg-vat { margin-top: 6px; font-size: 13px; color: var(--muted); }
+    .pkg-promise {
+      margin-top: 14px;
+      display: inline-block;
+      background: var(--ink);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .pkg-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      list-style: none;
+    }
+    .pkg-chips li {
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: var(--surface);
+    }
+    .pkg-chips li strong { display: block; font-size: 15px; font-weight: 800; }
+    .pkg-chips li span { display: block; margin-top: 2px; font-size: 12.5px; color: var(--sub); }
+    .pkg-chips li.wide {
+      grid-column: span 2;
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+    .pkg-chips li.wide span { color: #d6d6d0; }
+
+    /* Form */
+    .form-wrap {
+      margin-top: 22px;
+      max-width: 600px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; margin-bottom: 6px; }
+    .field input, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #d5d5ce;
+      border-radius: 9px;
+      background: #ffffff;
+      font: inherit;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--ink); }
+    .field textarea { min-height: 90px; resize: vertical; }
+    .submit-btn {
+      width: 100%;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 10px;
+      background: var(--ink);
+      color: #ffffff;
+      font: inherit;
+      font-size: 15.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .submit-btn:disabled { opacity: 0.6; cursor: wait; }
+    .form-msg { margin-top: 12px; font-size: 14px; font-weight: 600; display: none; }
+    .form-msg.ok { display: block; color: var(--ink); }
+    .form-msg.err { display: block; color: #b91c1c; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 34px 0 48px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    .legal { color: var(--sub); margin-bottom: 10px; font-size: 13px; }
+
+    @media (max-width: 860px) {
+      .deliv-grid { grid-template-columns: 1fr; gap: 26px; }
+      .flow-qr-row { grid-template-columns: 1fr; }
+      .flow-qr-row .deliv-img { max-width: 100%; }
+      .flow-info-grid { grid-template-columns: repeat(2, 1fr); }
+      .flow-call-bar { grid-template-columns: 1fr; }
+      .benefit-bar { grid-template-columns: repeat(2, 1fr); }
+      .pkg-box { grid-template-columns: 1fr; gap: 24px; padding: 28px 22px; }
+    }
+    @media (max-width: 680px) {
+      .hero { padding: 48px 0 36px; }
+      .hero-strip { grid-template-columns: 1fr; gap: 12px; }
+      section { padding: 44px 0; }
+      .reels-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .flow-step { padding: 24px 18px; }
+      .flow-reels3 { grid-template-columns: 1fr; }
+      .flow-photos2 { grid-template-columns: 1fr; }
+      .pkg-chips { grid-template-columns: 1fr; }
+      .pkg-chips li.wide { grid-column: span 1; }
+      .form-wrap { padding: 22px 18px; }
+    }
+  </style>
 </head>
 <body>
-
-<header>
-  <div class="nav-in">
-    <a class="brand" href="#top">
-      <img src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
-      <span class="brand-sep" aria-hidden="true"></span>
-      <span>공실제로</span>
-    </a>
-    <nav aria-label="주요 메뉴">
-      <a href="#package">구성</a>
-      <a href="#catalog">카탈로그 예시</a>
-      <a href="#special-video">특별 영상</a>
-      <a href="#contact">문의</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <span class="hero-badge">상가 · 사무실 · 공실 홍보 대행</span>
-      <h1>이 공실, 나갈 때까지.</h1>
-      <p class="hero-lead">가상 완공 사진, 릴스 3편, 물건 카탈로그 제작부터 <b>브랜드 본사 메일 50통 대행 발송</b>까지 한 번에 진행합니다. 사장님께 문제 생기지 않게 <b>데이런 공식 메일로 대신 보내드립니다.</b></p>
-      <div class="hero-price-row">
-        <span class="hero-price">248,000원</span>
-        <span class="hero-price-sub">단일 패키지 · 부가세 별도 · 전자세금계산서 발행</span>
-      </div>
-      <div class="hero-cta-row">
-        <a class="btn-kakao" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카카오톡 1:1 상담</a>
-        <a class="btn-sub" href="sample-catalog.html">가상 물건 카탈로그 예시 보기 →</a>
-      </div>
+  <header>
+    <div class="wrap header-in">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span>공실제로</span>
+      </a>
+      <a class="hdr-cta" href="#contact">신청 문의</a>
     </div>
-  </section>
+  </header>
 
-  <!-- 01 PACKAGE -->
-  <section class="sec" id="package">
-    <div class="wrap">
-      <p class="sec-k">01 — 기본 패키지 구성</p>
-      <h2 class="sec-title">248,000원에 전부 포함됩니다.</h2>
-      <p class="sec-lead">복잡한 옵션 없이 공실 홍보에 바로 쓸 수 있는 핵심 제작물과 본사 메일 발송까지 하나로 묶었습니다.</p>
-
-      <div class="pack-grid">
-        <article class="pack-card highlight">
-          <span class="pack-tag">핵심 · 대행 발송</span>
-          <h3>브랜드 본사 메일 50통 발송 (물건 카탈로그 동봉)</h3>
-          <p>제작한 <b>물건 카탈로그를 50통 메일에 함께 동봉</b>해 상가 입점을 검토하는 프랜차이즈·브랜드 본사 담당자에게 보냅니다.</p>
-          <div class="safe-note">
-            <b>사장님께 문제 안 생기게, 데이런 메일로 발송합니다.</b><br />
-            대표님 개인·업체 이메일을 쓰지 않고 데이런 공식 발신 메일(<code>dayirundayirun@gmail.com</code>)로 광고 표기 및 수신거부 안내를 갖춰 대신 보냅니다.
-          </div>
-        </article>
-
-        <article class="pack-card">
-          <span class="pack-tag">제작물 1</span>
-          <h3>물건 카탈로그 제작</h3>
-          <p>외관, 전용면적, 임대 조건, 가상 완공 사진, 추천 업종, 대표님 직통 번호까지 한눈에 보기 쉽게 정리한 웹·PDF 카탈로그를 만듭니다.</p>
-        </article>
-
-        <article class="pack-card">
-          <span class="pack-tag">제작물 2</span>
-          <h3>가상 완공 사진 (전·후 비교)</h3>
-          <p>텅 빈 콘크리트 공실을 카페·베이커리·쇼룸·클리닉 등 원하시는 업종으로 미리 꾸며 보여줍니다. (AI 가상 연출 사실 표기)</p>
-        </article>
-
-        <article class="pack-card">
-          <span class="pack-tag">제작물 3</span>
-          <h3>원하시는 업종 릴스 3편</h3>
-          <p>실제 매물 사진과 가상 완공 연출을 바탕으로 짧은 세로 홍보 영상 3편을 제작해 SNS·문자로 바로 보내실 수 있게 드립니다.</p>
-        </article>
-
-        <article class="pack-card">
-          <span class="pack-tag">제작물 4</span>
-          <h3>매물 전용 소개 페이지</h3>
-          <p>매물 정보와 가상 완공 모습을 순서대로 정리한 전용 소개 페이지를 제작합니다. 모든 문의 버튼은 대표님 번호로 바로 연결됩니다.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 CATALOG SAMPLE -->
-  <section class="sec alt" id="catalog">
-    <div class="wrap">
-      <p class="sec-k">02 — 물건 카탈로그 제작 예시</p>
-      <h2 class="sec-title">50통 메일에 함께 나가는 카탈로그, 직접 열어 보세요.</h2>
-      <p class="sec-lead">가상의 매물(송도 더 센트럴 스퀘어 1층 코너 104호 · 전용 28평)로 실제 납품 수준 그대로 제작한 예시입니다.</p>
-
-      <div class="cat-preview-box">
-        <div class="cat-img-row">
-          <img src="img/catalog-exterior.jpg" alt="가상 매물 외관 이미지" />
-          <img src="img/catalog-empty.jpg" alt="가상 매물 현재 공실 내부" />
-          <img src="img/catalog-fitout.jpg" alt="가상 매물 AI 가상 완공 카페" />
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <h1>이 공실, 나갈 때까지.</h1>
+        <p class="lead">릴스 3편 · 전용 상세페이지 · 물건 카탈로그 · 유리창 QR · 메일 50통</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">248,000원 신청하기</a>
+          <a class="btn-secondary" href="#reels">릴스 샘플 보기</a>
         </div>
-        <div class="cat-meta">
+        <div class="hero-strip">
+          <div class="strip-item">
+            <strong>릴스 3편 제작</strong>
+            <span>업종별 9:16 가상 완공 영상</span>
+          </div>
+          <div class="strip-item">
+            <strong>모든 제작물 대표님 번호 연결</strong>
+            <span>릴스·페이지·브로셔·QR 전화 바로 걸림</span>
+          </div>
+          <div class="strip-item">
+            <strong>팔릴 때까지 무상 수정</strong>
+            <span>가격·사진·문구·연락처 계속 반영</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="reels">
+      <div class="wrap">
+        <h2 class="sec-title">원하시는 업종으로 릴스 3편 제작</h2>
+        <p class="sec-sub">아래 6개는 참고 예시이며, 매물에 맞는 원하시는 업종 3가지로 만들어 드립니다.</p>
+
+        <div class="reels-grid">
+          <article class="reel-card">
+            <div class="reel-frame">
+              <video
+                src="sample-v2/cafe-20s.mp4"
+                poster="sample-v2/cafe-poster.jpg"
+                controls
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="reel-top">
+                <span class="reel-num">01</span>
+                <span class="reel-badge live">재생 가능 · 20초</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>스페셜티 카페</strong>
+              <span>1층 코너</span>
+            </div>
+          </article>
+
+          <article class="reel-card">
+            <div class="reel-frame pending">
+              <img src="sample-v2/office.jpg" alt="디자인 오피스 릴스 예시" />
+              <div class="reel-top">
+                <span class="reel-num">02</span>
+                <span class="reel-badge soon">추가 예정</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>디자인 오피스</strong>
+              <span>지산 · 사무실</span>
+            </div>
+          </article>
+
+          <article class="reel-card">
+            <div class="reel-frame pending">
+              <img src="sample-v2/pilates.jpg" alt="필라테스 릴스 예시" />
+              <div class="reel-top">
+                <span class="reel-num">03</span>
+                <span class="reel-badge soon">추가 예정</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>필라테스</strong>
+              <span>자연광</span>
+            </div>
+          </article>
+
+          <article class="reel-card">
+            <div class="reel-frame pending">
+              <img src="sample-v2/showroom.jpg" alt="쇼룸 편집샵 릴스 예시" />
+              <div class="reel-top">
+                <span class="reel-num">04</span>
+                <span class="reel-badge soon">추가 예정</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>쇼룸 · 편집샵</strong>
+              <span>전면 통창</span>
+            </div>
+          </article>
+
+          <article class="reel-card">
+            <div class="reel-frame pending">
+              <img src="sample-v2/clinic.jpg" alt="피부 클리닉 릴스 예시" />
+              <div class="reel-top">
+                <span class="reel-num">05</span>
+                <span class="reel-badge soon">추가 예정</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>피부 · 클리닉</strong>
+              <span>화이트 톤</span>
+            </div>
+          </article>
+
+          <article class="reel-card">
+            <div class="reel-frame pending">
+              <img src="sample-v2/bakery.jpg" alt="베이커리 와인바 릴스 예시" />
+              <div class="reel-top">
+                <span class="reel-num">06</span>
+                <span class="reel-badge soon">추가 예정</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <strong>베이커리 · 와인바</strong>
+              <span>야간 무드</span>
+            </div>
+          </article>
+        </div>
+        <p class="source-note">※ 모든 샘플은 실제 공실 구조를 바탕으로 만든 AI 가상 연출 예시입니다.</p>
+      </div>
+    </section>
+
+    <section id="deliverables">
+      <div class="wrap">
+        <h2 class="sec-title">전용 상세페이지에 이게 다 들어갑니다</h2>
+        <p class="sec-sub">링크 하나로 끝나는 실제 화면 구성입니다. 위에서 아래로 쭉 보시면 됩니다.</p>
+
+        <div class="flow-wrap">
+          <div class="flow-head">
+            <strong>예시 매물 · 부평 제이타워3차 1층 코너</strong>
+            <span>담당 · 미다스공인중개사사무소 (010-2077-3333)</span>
+          </div>
+
+          <!-- 01. 세로영상 3편 -->
+          <div class="flow-step">
+            <span class="step-label">01 · 세로 영상 3편</span>
+            <h3 class="step-title">원하시는 업종으로 만든 9:16 릴스 3편</h3>
+            <p class="step-desc">상세페이지 맨 위에 바로 재생되게 들어가며, 인스타·유튜브·당근에도 그대로 올리실 수 있습니다.</p>
+            <div class="flow-reels3">
+              <div class="reel-card">
+                <div class="reel-frame">
+                  <video src="sample-v2/cafe-20s.mp4" poster="sample-v2/cafe-poster.jpg" controls playsinline preload="metadata"></video>
+                  <div class="reel-top">
+                    <span class="reel-num">업종 1</span>
+                    <span class="reel-badge live">재생 가능 · 20초</span>
+                  </div>
+                </div>
+              </div>
+              <div class="reel-card">
+                <div class="reel-frame pending">
+                  <img src="sample-v2/office.jpg" alt="요청 업종 2 세로 영상 자리" />
+                  <div class="reel-top">
+                    <span class="reel-num">업종 2</span>
+                    <span class="reel-badge soon">원하는 업종 제작</span>
+                  </div>
+                </div>
+              </div>
+              <div class="reel-card">
+                <div class="reel-frame pending">
+                  <img src="sample-v2/pilates.jpg" alt="요청 업종 3 세로 영상 자리" />
+                  <div class="reel-top">
+                    <span class="reel-num">업종 3</span>
+                    <span class="reel-badge soon">원하는 업종 제작</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02. 매물 정보 + 월 고정지출 -->
+          <div class="flow-step">
+            <span class="step-label">02 · 매물 핵심 정보</span>
+            <h3 class="step-title">전화 오기 전에 궁금한 숫자부터 한눈에</h3>
+            <div class="flow-info-grid">
+              <div class="flow-stat"><span>보증금</span><strong>3,000만</strong></div>
+              <div class="flow-stat"><span>월세</span><strong>150만</strong></div>
+              <div class="flow-stat"><span>권리금</span><strong>0원</strong></div>
+              <div class="flow-stat"><span>전용면적</span><strong>13.18평</strong></div>
+            </div>
+            <div class="flow-cost-bar">
+              <div>예상 월 고정지출 · 약 160만 원</div>
+              <span>월세 150만 + 예상 관리비 약 10만 · 주차 가능 · 즉시 입주</span>
+            </div>
+          </div>
+
+          <!-- 03. 실제 사진 + 3D 가상 완공 이미지 -->
+          <div class="flow-step">
+            <span class="step-label">03 · 실제 사진 + 3D 가상 완공 이미지</span>
+            <h3 class="step-title">현재 공실 사진과 완공 모습을 함께 배치</h3>
+            <div class="ba-wrap">
+              <img src="sample-v2/deliverable-before-after.jpg" alt="빈 공실 사진과 AI 가상 완공 비교" />
+            </div>
+            <div class="flow-photos2">
+              <img src="sample/jtower3/ext.jpg" alt="제이타워3차 실제 외관 사진" />
+              <img src="sample/jtower3/sub.jpg" alt="제이타워3차 실제 내부 사진" />
+            </div>
+          </div>
+
+          <!-- 04. 물건 카탈로그 제작 -->
+          <div class="flow-step">
+            <span class="step-label">04 · 물건 카탈로그 제작</span>
+            <h3 class="step-title">딱 이 물건만 담은 PDF · 인쇄용 카탈로그</h3>
+            <p class="step-desc">외관, 현재 상태와 가상 완공 비교, 임대 조건, 추천 업종까지 한눈에 보기 쉽게 제작합니다. 아래는 가상 물건 예시 화면입니다.</p>
+            <div class="flow-photos2" style="margin-top:16px;">
+              <img src="img/catalog-shot-1.jpg" alt="가상 물건 카탈로그 표지 예시" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;" />
+              <img src="img/catalog-shot-2.jpg" alt="가상 물건 카탈로그 전후 비교 예시" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;" />
+            </div>
+          </div>
+
+          <!-- 05. 유리창 A4 정적 QR 포스터 -->
+          <div class="flow-step">
+            <span class="step-label">05 · 유리창 A4 정적 QR 포스터</span>
+            <h3 class="step-title">출력해서 붙이면 이 페이지로 바로 열립니다</h3>
+            <div class="flow-qr-row">
+              <div class="deliv-img">
+                <img src="sample-v2/deliverable-qr-poster.jpg" alt="유리창 A4 정적 QR 포스터 실제 시안" />
+              </div>
+              <div class="benefit-bar" style="grid-template-columns:1fr; margin-top:0;">
+                <div class="benefit-chip" style="text-align:left;">만료 없는 정적 QR 코드 (팔릴 때까지 유지)</div>
+                <div class="benefit-chip" style="text-align:left;">지나가던 손님이 찍으면 릴스·조건 즉시 확인</div>
+                <div class="benefit-chip" style="text-align:left;">바로 출력해 붙이는 A4 고해상도 원본</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 06. 대표님 번호 바로 연결 버튼 -->
+          <div class="flow-step">
+            <span class="step-label">06 · 대표님 번호 바로 연결</span>
+            <h3 class="step-title">어디서 보든 대표님 번호로 바로 문의</h3>
+            <div class="flow-call-bar">
+              <div class="flow-btn dark">전화 바로 걸기 · 010-2077-3333</div>
+              <div class="flow-btn">문자로 문의 남기기</div>
+              <div class="flow-btn">이 페이지 링크 복사</div>
+            </div>
+          </div>
+
+          <!-- 07. 브랜드 본사 메일 50통 발송 -->
+          <div class="flow-step">
+            <span class="step-label">07 · 브랜드 본사 메일 50통 발송</span>
+            <h3 class="step-title">제작한 물건 카탈로그를 50곳에 함께 보냅니다</h3>
+            <p class="step-desc">입점을 검토하는 프랜차이즈·브랜드 본사 담당자 50곳에 위 물건 카탈로그를 동봉해 발송합니다. 사장님께 문제가 생기지 않도록 데이런 공식 메일로 대신 보내드립니다.</p>
+            <div class="flow-photos2" style="margin-top:14px;grid-template-columns:1fr;">
+              <img src="sample-v2/deliverable-mail-50.jpg" alt="브랜드 본사 메일 50통 발송 시안" style="width:100%;max-height:380px;object-fit:cover;border:1px solid var(--line);border-radius:10px;" />
+            </div>
+          </div>
+        </div>
+
+        <div class="benefit-bar">
+          <div class="benefit-chip">네이버·구글 검색 노출</div>
+          <div class="benefit-chip">카톡·문자 링크 미리보기</div>
+          <div class="benefit-chip">대표님 번호 바로 연결</div>
+          <div class="benefit-chip">팔릴 때까지 무상 수정</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <div class="pkg-box">
           <div>
-            <h3>더 센트럴 스퀘어 1층 코너 104호 (가상 예시)</h3>
-            <p>외관 · 전/후 비교 · 매물 요약표 · 추천 업종 3선 · 직통 문의 번호 · PDF 인쇄 지원</p>
+            <div class="pkg-label">공실제로 단일 패키지</div>
+            <div class="pkg-price">248,000원</div>
+            <div class="pkg-vat">월 유지비 0원 · 수수료 0원</div>
+            <div class="pkg-promise">팔릴 때까지 수정·보완</div>
           </div>
-          <a class="btn-main" href="sample-catalog.html">전체 카탈로그 열기 →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 SPECIAL VIDEO (NO ACTOR PHOTO / NO REFERENCE) -->
-  <section class="sec" id="special-video">
-    <div class="wrap">
-      <div class="special-box">
-        <div class="special-copy">
-          <span class="special-badge">별도 문의</span>
-          <h2>특별 영상 제작 — 배우·MC가 물건을 꼼꼼히 소개하는 영상</h2>
-          <p>배우·MC가 매물 현장에서 공간 동선, 채광, 층고, 주변 상권과 입지 장점까지 꼼꼼하게 짚어 소개하는 전용 영상을 제작합니다.</p>
-          <p>완성된 영상은 홈페이지·유튜브·SNS 등 원하시는 채널 어디에나 자유롭게 활용하실 수 있습니다.</p>
-          <ul class="special-points">
-            <li>홈페이지 게재 가능</li>
-            <li>유튜브 활용 가능</li>
-            <li>SNS 홍보 활용 가능</li>
-            <li>견적·일정 별도 문의</li>
+          <ul class="pkg-chips">
+            <li>
+              <strong>릴스 숏폼 3편 제작</strong>
+              <span>업종별 9:16 가상 완공 영상</span>
+            </li>
+            <li>
+              <strong>전용 상세페이지</strong>
+              <span>검색 노출 · 카톡 미리보기 포함</span>
+            </li>
+            <li>
+              <strong>물건 카탈로그 제작</strong>
+              <span>카톡 전송용 PDF · 인쇄용 원본</span>
+            </li>
+            <li>
+              <strong>브랜드 본사 메일 50통 발송</strong>
+              <span>제작한 카탈로그 동봉 · 대행 발송</span>
+            </li>
+            <li>
+              <strong>유리창 A4 정적 QR 포스터</strong>
+              <span>만료 없는 인쇄용 QR 코드</span>
+            </li>
+            <li class="wide">
+              <strong>모든 제작물에 대표님 번호 연결 + 팔릴 때까지 무상 수정</strong>
+              <span>가격·사진·문구·연락처 변경까지 매물이 나갈 때까지 반영합니다.</span>
+            </li>
           </ul>
         </div>
-        <div>
-          <a class="btn-kakao" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>특별 영상 별도 문의</a>
+      </div>
+    </section>
+
+    <section id="special-video" style="padding:48px 0;border-top:1px solid var(--line);background:#fafaf7;">
+      <div class="wrap">
+        <div style="border:1.5px solid #111;border-radius:16px;padding:30px 28px;background:#fff;">
+          <div style="display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#f2f2ee;border:1px solid #d8d8d2;color:#111;margin-bottom:12px;">별도 문의</div>
+          <h2 style="margin:0 0 10px;font-size:26px;font-weight:800;letter-spacing:-.025em;line-height:1.3;">특별 영상 제작 — 배우·MC가 물건을 꼼꼼히 소개하는 영상</h2>
+          <p style="margin:0 0 10px;font-size:15.5px;color:#444;line-height:1.68;">현장 동선, 채광, 층고, 주변 상권과 입지 장점까지 배우·MC가 직접 꼼꼼하게 소개하는 영상을 제작합니다. 홈페이지·유튜브·SNS 등에 자유롭게 활용하실 수 있습니다.</p>
+          <p style="margin:0;font-size:14px;color:#666;font-weight:600;">견적 및 촬영 일정은 아래 카카오톡으로 별도 문의해 주세요.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 04 CONTACT -->
-  <section class="sec alt" id="contact">
+    <section id="contact">
+      <div class="wrap">
+        <h2 class="sec-title">신청 문의</h2>
+        <div class="form-wrap">
+          <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#222">매물 위치·평수·공실 기간을 카카오톡으로 보내주시면 바로 안내해 드립니다.</p>
+          <a class="kakao1" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:50px;border-radius:8px;background:#FEE500;color:#191600;font-size:14.5px;font-weight:700;text-decoration:none;"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;flex:none;"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카카오톡 1:1 상담</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="wrap">
-      <div class="contact-card">
-        <div>
-          <h2>신청 및 상담 문의</h2>
-          <p>매물 위치·평수·공실 기간을 카카오톡으로 보내주시면 바로 안내해 드립니다.</p>
-        </div>
-        <a class="btn-kakao" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카카오톡 1:1 상담</a>
+      <div class="footer-brand">
+        <img src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span>공실제로</span>
       </div>
+      <p class="legal">
+        홍보 콘텐츠 제작 대행 서비스이며, 공인중개사법상 중개·알선 행위 및 거래 성사 수수료는 받지 않습니다. AI 가상 연출 결과물에는 관련 기준에 따라 가상 연출 사실을 표시합니다.
+      </p>
+      <p>
+        공실제로 · 데이런(DAYIRUN) · 대표 이다솜 · 사업자등록번호 329-07-03630<br />
+        인천광역시 남동구 논고개로 17 · <a href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">카카오톡 1:1 상담</a> · dayirundayirun@gmail.com
+      </p>
     </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-brand">
-      <img src="../img/dayirun-logo.png" alt="DAYIRUN 데이런" />
-      <span class="brand-sep" aria-hidden="true"></span>
-      <span>공실제로</span>
-    </div>
-    <p class="legal">홍보 콘텐츠 제작 대행 서비스이며, 공인중개사법상 중개·알선 행위 및 거래 성사 수수료는 받지 않습니다. AI 가상 연출 결과물에는 관련 기준에 따라 가상 연출 사실을 표시합니다.</p>
-    <p>공실제로 · 데이런(DAYIRUN) · 대표 이다솜 · 사업자등록번호 329-07-03630<br />인천광역시 남동구 논고개로 17 · dayirundayirun@gmail.com</p>
-  </div>
-</footer>
-
+  </footer>
 </body>
 </html>
