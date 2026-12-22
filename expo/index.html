@@ -522,40 +522,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.52);border-top:1px solid rg
       </div>
 
       <div class="apply-card">
-        <form class="form js-form" novalidate>
-          <div class="field">
-            <label for="f-company">회사명과 담당자</label>
-            <input id="f-company" type="text" name="company" placeholder="예: 데이런, 홍길동 담당자" autocomplete="organization" required>
-          </div>
-          <div class="field">
-            <label for="f-contact">회신받을 이메일</label>
-            <input id="f-contact" type="email" name="contact" placeholder="name@company.com" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="f-expo">박람회명과 희망 납품일</label>
-            <input id="f-expo" type="text" name="expo" placeholder="예: 2027 호텔페어, 1월 15일까지 납품 희망" autocomplete="off" required>
-          </div>
-          <div class="field">
-            <label for="f-product">제품이나 서비스 설명 또는 링크</label>
-            <textarea id="f-product" name="product" rows="3" placeholder="어떤 제품인지, 촬영 희망 사항이나 제품 링크를 적어 주세요" required></textarea>
-          </div>
-          <div class="field">
-            <label for="f-plan">희망 패키지</label>
-            <select id="f-plan" name="plan">
-              <option value="부스 스탠다드 (189만 원, 배우 1명)">부스 스탠다드 (189만 원, 배우 1명)</option>
-              <option value="부스 프로 (249만 원, 배우 2명)">부스 프로 (249만 원, 배우 2명)</option>
-              <option value="상담 후 결정">상담 후 결정</option>
-            </select>
-          </div>
-          <button class="submit" type="submit">빠른 일정 문의하기</button>
-          <a class="kakao1" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>궁금한 점은 카카오톡 1:1 상담</a>
-          <p class="f-err" hidden>필수 항목을 모두 입력해 주세요.</p>
-          <div class="f-result" hidden>
-            <p class="f-result-title">문의 내용이 정리되었습니다. 아래 링크로 메일 앱을 열거나, 내용을 복사해 dayirundayirun@gmail.com 으로 보내 주세요. 내용은 자동으로 클립보드에 복사됩니다.</p>
-            <pre class="f-msg"></pre>
-            <p class="f-actions"><a class="f-mail" href="mailto:dayirundayirun@gmail.com">메일 앱으로 보내기</a></p>
-          </div>
-        </form>
+        <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#222">박람회 일정·제품 설명·희망 패키지를 카카오톡으로 보내주시면 바로 회신드립니다.</p>
+        <a class="kakao1" style="margin-top:0" href="https://pf.kakao.com/_fhxeDX/chat" target="_blank" rel="noopener" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.87 5.32 4.68 6.72l-.95 3.5c-.08.3.26.54.52.37l4.17-2.76c.52.05 1.05.08 1.58.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카카오톡 1:1 상담</a>
       </div>
     </div>
   </section>
