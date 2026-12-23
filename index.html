@@ -351,7 +351,7 @@ h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spa
 .shorts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .short-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .short-frame{position:relative;width:100%;aspect-ratio:9/16;background:#111}
-.short-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.short-frame video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover;background:#111}
 .short-meta{padding:12px 14px 14px}
 .short-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;color:#1b5e43;background:#e6f2ec;padding:2px 8px;border-radius:999px;margin-bottom:6px}
 .short-meta h3{margin:0;font-size:13.5px;font-weight:700;line-height:1.45;color:var(--ink);letter-spacing:-.01em}
@@ -608,7 +608,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
         <div class="shorts-grid">
           <article class="short-card">
             <div class="short-frame">
-              <iframe src="https://www.youtube-nocookie.com/embed/d7Q2hvT2JHk?rel=0&amp;modestbranding=1" title="박씨전 신간 홍보 쇼츠 예시" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <video src="video/short-1.mp4" poster="video/short-1.jpg" controls playsinline preload="metadata" controlsList="nodownload" disablePictureInPicture aria-label="박씨전 신간 홍보 쇼츠 예시"></video>
             </div>
             <div class="short-meta">
               <span class="short-tag">예시 1 · 박씨전</span>
@@ -617,7 +617,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
           </article>
           <article class="short-card">
             <div class="short-frame">
-              <iframe src="https://www.youtube-nocookie.com/embed/AHKL4IO0QaU?rel=0&amp;modestbranding=1" title="벙어리 삼룡이 신간 홍보 쇼츠 예시" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <video src="video/short-2.mp4" poster="video/short-2.jpg" controls playsinline preload="metadata" controlsList="nodownload" disablePictureInPicture aria-label="벙어리 삼룡이 신간 홍보 쇼츠 예시"></video>
             </div>
             <div class="short-meta">
               <span class="short-tag">예시 2 · 벙어리 삼룡이</span>
@@ -626,7 +626,7 @@ footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(2
           </article>
           <article class="short-card">
             <div class="short-frame">
-              <iframe src="https://www.youtube-nocookie.com/embed/Sk9shPXeQEA?rel=0&amp;modestbranding=1" title="배따라기 신간 홍보 쇼츠 예시" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <video src="video/short-3.mp4" poster="video/short-3.jpg" controls playsinline preload="metadata" controlsList="nodownload" disablePictureInPicture aria-label="배따라기 신간 홍보 쇼츠 예시"></video>
             </div>
             <div class="short-meta">
               <span class="short-tag">예시 3 · 배따라기</span>
